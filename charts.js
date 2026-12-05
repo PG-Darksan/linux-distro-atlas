@@ -32,9 +32,9 @@ window.LINUX_ATLAS_CHARTS = (function () {
     const rowH = 44;
     const padTop = 14;
     const padBottom = 16;
-    const labelW = 248;
+    const labelW = 282;
     const valW = 86;
-    const width = 760;
+    const width = 800;
     const plotW = width - labelW - valW - 18;
     const height = padTop + bars.length * rowH + padBottom;
 
@@ -318,10 +318,11 @@ window.LINUX_ATLAS_CHARTS = (function () {
      ------------------------------------------------------------------------ */
   function renderRadarChart(container, seriesList, size) {
     if (!container || !seriesList || !seriesList.length) return;
-    const S = size || 300;
-    const cx = S / 2;
-    const cy = S / 2 + 4;
-    const R = S * 0.34;
+    const H = size || 280;
+    const W = H + 96;
+    const cx = W / 2;
+    const cy = H / 2 + 6;
+    const R = H * 0.33;
     const axes = [
       { key: "performance", label: "計算性能" },
       { key: "lightness", label: "軽量性" },
@@ -347,7 +348,7 @@ window.LINUX_ATLAS_CHARTS = (function () {
     let spokesSvg = "";
     axes.forEach((ax, i) => {
       const [x2, y2] = polar(i, 1);
-      const [lx, ly] = polar(i, 1.24);
+      const [lx, ly] = polar(i, 1.18);
       const anchor = Math.abs(lx - cx) < 10 ? "middle" : lx > cx ? "start" : "end";
       spokesSvg += `
         <line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="var(--border)" stroke-width="1"/>
@@ -395,7 +396,7 @@ window.LINUX_ATLAS_CHARTS = (function () {
         : "";
 
     container.innerHTML = `
-      <svg class="chart-svg" viewBox="0 0 ${S} ${S}" style="max-width:${S}px; margin:0 auto;" role="img" aria-label="5軸レーダーチャート">
+      <svg class="chart-svg" viewBox="0 0 ${W} ${H}" style="max-width:${W}px; width:100%; margin:0 auto;" role="img" aria-label="5軸レーダーチャート">
         ${gridSvg}
         ${spokesSvg}
         ${polysSvg}
@@ -424,7 +425,7 @@ window.LINUX_ATLAS_CHARTS = (function () {
     };
 
     const nodeH = 30;
-    const width = 875;
+    const width = 910;
     const height = 512;
 
     const edgesSvg = lineageData.edges

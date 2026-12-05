@@ -297,42 +297,42 @@ window.LINUX_ATLAS_DATA = {
     ],
     nodes: [
       // Root Kernel
-      { id: "kernel-root", label: "Linux Kernel", year: "1991", family: "all", x: 30, y: 245, w: 118, desc: "Linus Torvaldsが1991年に公開。全ディストリビューションの共通基盤。" },
+      { id: "kernel-root", label: "Linux Kernel", year: "1991", family: "all", x: 18, y: 245, w: 132, desc: "Linus Torvaldsが1991年に公開。全ディストリビューションの共通基盤。" },
 
       // Debian branch
-      { id: "debian", distroId: "debian", label: "Debian", year: "1993", family: "debian", x: 205, y: 78, w: 110 },
-      { id: "ubuntu", distroId: "ubuntu", label: "Ubuntu", year: "2004", family: "debian", x: 375, y: 34, w: 110 },
-      { id: "mx", distroId: "mx-linux", label: "MX Linux", year: "2014", family: "debian", x: 375, y: 84, w: 110 },
-      { id: "kali", distroId: "kali", label: "Kali / Tails", year: "2013", family: "debian", x: 375, y: 132, w: 110 },
-      { id: "raspi", distroId: "raspberry-pi-os", label: "Raspberry Pi OS", year: "2012", family: "debian", x: 545, y: 120, w: 136 },
-      { id: "mint", distroId: "linux-mint", label: "Linux Mint", year: "2006", family: "debian", x: 545, y: 16, w: 118 },
-      { id: "pop", distroId: "pop-os", label: "Pop!_OS", year: "2017", family: "debian", x: 545, y: 52, w: 118 },
-      { id: "zorin", distroId: "zorin-os", label: "Zorin / elementary", year: "2009", family: "debian", x: 545, y: 86, w: 136 },
+      { id: "debian", distroId: "debian", label: "Debian", year: "1993", family: "debian", x: 196, y: 78, w: 118 },
+      { id: "ubuntu", distroId: "ubuntu", label: "Ubuntu", year: "2004", family: "debian", x: 374, y: 34, w: 118 },
+      { id: "mx", distroId: "mx-linux", label: "MX Linux", year: "2014", family: "debian", x: 374, y: 84, w: 124 },
+      { id: "kali", distroId: "kali", label: "Kali / Tails", year: "2013", family: "debian", x: 374, y: 132, w: 132 },
+      { id: "raspi", distroId: "raspberry-pi-os", label: "Raspberry Pi OS", year: "2012", family: "debian", x: 564, y: 120, w: 162 },
+      { id: "mint", distroId: "linux-mint", label: "Linux Mint", year: "2006", family: "debian", x: 564, y: 16, w: 134 },
+      { id: "pop", distroId: "pop-os", label: "Pop!_OS", year: "2017", family: "debian", x: 564, y: 52, w: 124 },
+      { id: "zorin", distroId: "zorin-os", label: "Zorin / elementary", year: "2009", family: "debian", x: 564, y: 86, w: 172 },
 
       // Red Hat branch
-      { id: "redhat-root", label: "Red Hat Linux", year: "1994", family: "redhat", x: 205, y: 205, w: 118, desc: "RPMパッケージ形式を生んだ商業Linuxの先駆者。2003年にFedoraとRHELへ分離。" },
-      { id: "fedora", distroId: "fedora", label: "Fedora", year: "2003", family: "redhat", x: 375, y: 184, w: 110 },
-      { id: "rhel", distroId: "rhel", label: "RHEL", year: "2000", family: "redhat", x: 375, y: 232, w: 110 },
-      { id: "bazzite", distroId: "bazzite", label: "Atomic / Bazzite", year: "2023", family: "redhat", x: 545, y: 170, w: 136 },
-      { id: "rocky", distroId: "rocky-linux", label: "Rocky / AlmaLinux", year: "2021", family: "redhat", x: 545, y: 214, w: 136 },
-      { id: "amazon", distroId: "amazon-linux", label: "Amazon Linux", year: "2010", family: "redhat", x: 545, y: 252, w: 136 },
+      { id: "redhat-root", label: "Red Hat Linux", year: "1994", family: "redhat", x: 196, y: 205, w: 138, desc: "RPMパッケージ形式を生んだ商業Linuxの先駆者。2003年にFedoraとRHELへ分離。" },
+      { id: "fedora", distroId: "fedora", label: "Fedora", year: "2003", family: "redhat", x: 374, y: 184, w: 118 },
+      { id: "rhel", distroId: "rhel", label: "RHEL", year: "2000", family: "redhat", x: 374, y: 232, w: 118 },
+      { id: "bazzite", distroId: "bazzite", label: "Atomic / Bazzite", year: "2023", family: "redhat", x: 564, y: 170, w: 166 },
+      { id: "rocky", distroId: "rocky-linux", label: "Rocky / AlmaLinux", year: "2021", family: "redhat", x: 564, y: 214, w: 174 },
+      { id: "amazon", distroId: "amazon-linux", label: "Amazon Linux", year: "2010", family: "redhat", x: 564, y: 252, w: 152 },
 
       // Arch branch
-      { id: "arch", distroId: "arch", label: "Arch Linux", year: "2002", family: "arch", x: 205, y: 318, w: 110 },
-      { id: "cachyos", distroId: "cachyos", label: "CachyOS", year: "2021", family: "arch", x: 385, y: 292, w: 118 },
-      { id: "steamos", distroId: "steamos", label: "SteamOS 3", year: "2022", family: "arch", x: 385, y: 332, w: 118 },
-      { id: "endeavour", distroId: "endeavouros", label: "Endeavour / Manjaro", year: "2011", family: "arch", x: 545, y: 312, w: 148 },
+      { id: "arch", distroId: "arch", label: "Arch Linux", year: "2002", family: "arch", x: 196, y: 318, w: 130 },
+      { id: "cachyos", distroId: "cachyos", label: "CachyOS", year: "2021", family: "arch", x: 374, y: 292, w: 124 },
+      { id: "steamos", distroId: "steamos", label: "SteamOS 3", year: "2022", family: "arch", x: 374, y: 332, w: 132 },
+      { id: "endeavour", distroId: "endeavouros", label: "Endeavour / Manjaro", year: "2011", family: "arch", x: 564, y: 312, w: 184 },
 
       // SUSE branch
-      { id: "suse-root", distroId: "opensuse-tumbleweed", label: "openSUSE Tumbleweed", year: "1994", family: "suse", x: 205, y: 392, w: 158 },
-      { id: "leap", distroId: "opensuse-leap", label: "openSUSE Leap / SLES", year: "2015", family: "suse", x: 410, y: 392, w: 162 },
+      { id: "suse-root", distroId: "opensuse-tumbleweed", label: "openSUSE Tumbleweed", year: "1994", family: "suse", x: 196, y: 392, w: 198 },
+      { id: "leap", distroId: "opensuse-leap", label: "openSUSE Leap / SLES", year: "2015", family: "suse", x: 438, y: 392, w: 202 },
 
       // Independent branch
-      { id: "slackware", distroId: "slackware", label: "Slackware", year: "1993", family: "indep", x: 205, y: 460, w: 110 },
-      { id: "gentoo", distroId: "gentoo", label: "Gentoo", year: "2000", family: "indep", x: 345, y: 460, w: 100 },
-      { id: "nixos", distroId: "nixos", label: "NixOS", year: "2003", family: "indep", x: 472, y: 460, w: 96 },
-      { id: "alpine", distroId: "alpine", label: "Alpine Linux", year: "2005", family: "indep", x: 594, y: 460, w: 116 },
-      { id: "void", distroId: "void", label: "Void / Talos", year: "2008", family: "indep", x: 734, y: 460, w: 114 }
+      { id: "slackware", distroId: "slackware", label: "Slackware", year: "1993", family: "indep", x: 196, y: 460, w: 124 },
+      { id: "gentoo", distroId: "gentoo", label: "Gentoo", year: "2000", family: "indep", x: 338, y: 460, w: 112 },
+      { id: "nixos", distroId: "nixos", label: "NixOS", year: "2003", family: "indep", x: 468, y: 460, w: 108 },
+      { id: "alpine", distroId: "alpine", label: "Alpine Linux", year: "2005", family: "indep", x: 594, y: 460, w: 136 },
+      { id: "void", distroId: "void", label: "Void / Talos", year: "2008", family: "indep", x: 748, y: 460, w: 136 }
     ],
     edges: [
       { from: "kernel-root", to: "debian", family: "debian" },
@@ -1678,7 +1678,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Xfce（Xubuntu / MX / Void）", value: 250, color: "#15929c", highlight: true, note: "軽さと実用性の名作" },
           { label: "Hyprland / Sway（タイル型WM）", value: 280, color: "#0e7c86", note: "Wayland超高速キーボード操作" },
           { label: "MATE（Ubuntu MATE / Mint）", value: 340, color: "#457b24", note: "伝統的GNOME 2系UI" },
-          { label: "KDE Plasma 6（Fedora / CachyOS / Arch）", value: 480, color: "#1c5ba3", note: "500超の設定項目なのに軽量" },
+          { label: "KDE Plasma 6（Fedora / CachyOS等）", value: 480, color: "#1c5ba3", note: "500超の設定項目・Arch/Fedoraでも軽量" },
           { label: "COSMIC（Pop!_OS・Rust製）", value: 580, color: "#c55315", note: "次世代高速タイル対応" },
           { label: "Cinnamon（Linux Mint標準）", value: 650, color: "#528c32", note: "最もWindowsに近い操作感" },
           { label: "GNOME 50（Ubuntu / Fedora標準）", value: 1120, color: "#c95119", note: "洗練ワークフロー・推奨8GB" }
