@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linuxディストリビューション完全図鑑 — シェア率・性能比較・系統樹・おすすめ診断 (2026)</title>
+  <meta
+    name="description"
+    content="主要31のLinuxディストリビューション（Ubuntu / Debian / Mint / Fedora / CachyOS / Arch / SteamOS / Bazzite / RHEL / Rocky / Alma / NixOS / Alpine等）を網羅解説。2026年最新シェア率・Phoronix性能ベンチマーク比較・系統樹・1対1比較・最適診断・パッケージコマンド変換まで1ページで完結。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Linuxディストリビューション完全図鑑 (Linux Distro Atlas)" />
+  <meta
+    property="og:description"
+    content="主要31ディストリの網羅解説、2026年最新シェア率（デスクトップ・Webサーバー・Steam・開発者）、性能ベンチマーク比較、系統樹、最適診断、コマンド変換ラボを搭載。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/linux-distro-atlas/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">Linuxディストリビューション完全図鑑</span>
+          <span class="brand-sub">Linux Distro Atlas · 2026</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主要セクション">
+        <a class="nav-link" href="#anatomy">構造</a>
+        <a class="nav-link" href="#market-share">シェア率</a>
+        <a class="nav-link" href="#lineage">系統樹</a>
+        <a class="nav-link" href="#catalog">完全図鑑</a>
+        <a class="nav-link" href="#benchmarks">性能比較</a>
+        <a class="nav-link" href="#tools">診断・コマンド</a>
+        <a class="nav-link" href="#quiz-glossary">クイズ・辞典</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-counter" href="#visitor-counter" title="来客数カウンターへ移動">
+          <span class="header-counter-label">来客数</span>
+          <span class="header-counter-value" id="header-visitor-count">---</span>
+        </a>
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="サイト内検索を開く">
+          <span>検索</span>
+          <span class="kbd-hint">⌘K</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="カラーテーマを切替" aria-pressed="false">
+          <span id="theme-label">ダーク</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          メニュー
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-nav-list">
+        <a class="nav-link" href="#anatomy">01. 構造と仕組み</a>
+        <a class="nav-link" href="#market-share">02. 最新シェア率</a>
+        <a class="nav-link" href="#lineage">03. 系統樹マップ</a>
+        <a class="nav-link" href="#catalog">04. 主要31ディストリ図鑑</a>
+        <a class="nav-link" href="#benchmarks">05. 性能ベンチマーク比較</a>
+        <a class="nav-link" href="#tools">06. 最適診断・コマンド変換</a>
+        <a class="nav-link" href="#quiz-glossary">07. クイズ・用語辞典</a>
+        <a class="nav-link" href="#visitor-counter">来客数カウンター</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         01. HERO & INTERACTIVE OS ANATOMY STACK
+         ==================================================================== -->
+    <section class="hero" id="anatomy">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker">COMPREHENSIVE LINUX ECOSYSTEM REFERENCE · 2026 EDITION</p>
+            <h1 class="hero-title">
+              Linuxディストリビューションの<br />
+              構造・シェア率・性能差を<br />
+              体系的に解き明かす完全図鑑
+            </h1>
+            <p class="hero-desc">
+              同じ「Linuxカーネル」を心臓部に持ちながら、なぜ世界には何百ものディストリビューションが存在するのか。
+              Debian / Ubuntu・Red Hat / Fedora・Arch・SUSE・独立系・イミュータブルOSまで
+              主要 <strong class="mono" id="distro-total-count">31</strong> ディストリを網羅し、
+              <strong>2026年最新の用途別シェア率</strong>と<strong>実測傾向に基づく性能ベンチマーク比較</strong>を
+              インタラクティブに比較検証できます。
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#market-share">最新シェア率を見る</a>
+              <a class="btn btn-secondary" href="#benchmarks">性能ベンチマーク比較</a>
+              <a class="btn btn-ghost" href="#tools">最適ディストリ診断</a>
+            </div>
+
+            <div class="kpi-strip" aria-label="2026年Linux主要指標">
+              <div class="kpi-item">
+                <div class="kpi-value">64.7%</div>
+                <div class="kpi-label">公開Webサーバーシェア</div>
+                <div class="kpi-source">W3Techs · 2026年12月</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value">4.36%</div>
+                <div class="kpi-label">デスクトップ世界シェア</div>
+                <div class="kpi-source">StatCounter · 2026年6月</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value">4.18%</div>
+                <div class="kpi-label">Steamゲーマー比率</div>
+                <div class="kpi-source">2026年11月 (3月最高5.33%)</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value">100%</div>
+                <div class="kpi-label">TOP500スパコン稼働率</div>
+                <div class="kpi-source">K8s本番クラスタ 96%</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="anatomy-card" aria-label="Linuxディストリビューションの6層構造">
+            <div class="anatomy-head">
+              <h2>ディストリビューションを構成する6層</h2>
+              <span>クリックして各層の違いを確認</span>
+            </div>
+            <div class="stack-layers" id="anatomy-stack-list"></div>
+            <div class="stack-detail" id="anatomy-detail-box"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. MARKET SHARE OBSERVATORY (2026 MULTI-LENS)
+         ==================================================================== -->
+    <section class="section section-alt" id="market-share">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 02 · MARKET SHARE OBSERVATORY</span>
+            <h2 class="section-title">Linuxシェア率徹底分析（2026年・5つの統計視点）</h2>
+            <p class="section-lead">
+              「一番人気のあるLinuxは？」という問いに単一の答えはありません。
+              <strong>デスクトップ・Webサーバー・ゲーマー・開発者・検索注目度</strong>の5つの母集団で王者がまったく異なるため、
+              それぞれの最新一次統計を並べて真の勢力図を可視化します。
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar" id="share-tab-bar" role="tablist" aria-label="シェア統計の切替">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-share-tab="desktop">
+            デスクトップ ＆ 全デバイス
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-share-tab="server">
+            Webサーバー（W3Techs）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-share-tab="steam">
+            Steamゲーマー（2026）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-share-tab="developer">
+            開発者利用（Stack Overflow）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-share-tab="interest">
+            DistroWatch注目度
+          </button>
+        </div>
+
+        <div class="share-layout">
+          <div class="chart-panel">
+            <div class="chart-head">
+              <h3 class="chart-title" id="share-chart-title">---</h3>
+              <span class="chart-meta" id="share-chart-source">---</span>
+            </div>
+            <div class="chart-host" id="share-chart-host"></div>
+          </div>
+
+          <div class="insight-panel" id="share-insights-host"></div>
+        </div>
+
+        <div class="share-summary-grid" id="share-lens-grid" aria-label="4領域別リーダーまとめ"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. INTERACTIVE PHYLOGENETIC LINEAGE TREE
+         ==================================================================== -->
+    <section class="section" id="lineage">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 03 · FAMILY LINEAGE TREE</span>
+            <h2 class="section-title">Linuxディストリビューション系統樹（1991–2026）</h2>
+            <p class="section-lead">
+              数百に及ぶLinuxディストリビューションも、源流をたどれば大きく5つの大系統（Debian系・Red Hat系・Arch系・SUSE系・独立系）に整理できます。
+              系統フィルタや各ノードをクリックすると、派生関係と特徴を確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="lineage-toolbar">
+          <div class="chip-group" id="lineage-family-bar"></div>
+          <span class="mono" style="font-size:0.76rem; color:var(--ink-muted);">ノードをクリックして詳細を表示</span>
+        </div>
+
+        <div class="lineage-wrap">
+          <div id="lineage-svg-host"></div>
+          <div class="lineage-inspector" id="lineage-inspector"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. COMPREHENSIVE 31-DISTRO ENCYCLOPEDIA
+         ==================================================================== -->
+    <section class="section section-alt" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 04 · COMPLETE ENCYCLOPEDIA</span>
+            <h2 class="section-title">主要31ディストリビューション網羅図鑑</h2>
+            <p class="section-lead">
+              初心者向けデスクトップから最速ゲーミングOS、10年保証のエンタープライズサーバー、極小コンテナ基盤、次世代イミュータブルOSまで完全収録。
+              気になるOSを最大3つまで「比較に追加」して性能比較ラボへ送れます。
+            </p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="catalog-top-row">
+            <input
+              type="search"
+              class="search-input"
+              id="catalog-search"
+              placeholder="キーワード検索（例: CachyOS, Btrfs, musl, ゲーミング, 初心者, Kubernetes）..."
+              aria-label="ディストリビューションを検索"
+            />
+            <select class="select-control" id="catalog-release-filter" aria-label="リリース方式で絞り込み">
+              <option value="all">全リリース方式</option>
+              <option value="lts">LTS / 固定リリース</option>
+              <option value="rolling">ローリングリリース</option>
+              <option value="immutable">イミュータブル / 宣言型</option>
+            </select>
+            <select class="select-control" id="catalog-sort" aria-label="並び替え">
+              <option value="recommended">おすすめ順</option>
+              <option value="share">シェア・普及度順</option>
+              <option value="compute">計算性能が高い順</option>
+              <option value="ram">軽量（アイドルRAM少ない順）</option>
+              <option value="stability">安定性が高い順</option>
+              <option value="ease">初心者向け度順</option>
+              <option value="founded">歴史が古い順</option>
+            </select>
+          </div>
+          <div class="chip-group" id="catalog-cat-bar" aria-label="用途カテゴリ絞り込み"></div>
+          <div class="chip-group" id="catalog-family-bar" aria-label="系統絞り込み"></div>
+        </div>
+
+        <div class="compare-tray" id="compare-tray" aria-label="選択中の比較リスト">
+          <strong style="font-size:0.83rem;">比較リスト（最大3つ）:</strong>
+          <div style="display:flex; flex-wrap:wrap; gap:6px; flex:1;" id="compare-tray-pills"></div>
+          <button type="button" class="btn btn-primary btn-xs" id="compare-jump-btn">並列比較へ移動 ↓</button>
+          <button type="button" class="btn btn-ghost btn-xs" id="compare-clear-btn">初期化</button>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <span id="catalog-count-note">---</span>
+          <span class="mono" style="font-size:0.75rem;">カード内の「詳細スペック」で5軸レーダー・長所/短所を表示</span>
+        </div>
+
+        <div class="distro-grid" id="distro-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook PR Ad (Tailored for Linux Users)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="72"
+              height="72"
+              alt="HisatorNotebook アプリアイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">Linuxコマンド集・サーバー構成図・ベンチマーク比較・3大AI＆AI CLIを、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・PDF/Office/Markdown直接編集・広告なしの集中動画学習に加え、
+              <strong>ChatGPT / Gemini / Claude ＆ Claude Code / Codex / Antigravity CLI</strong> の統合ランチャー、
+              CPU/GPU/LLM性能比較、さらにはIT系を含む<strong>317資格試験対策</strong>まで備えたオールインワンノートアプリです。
+              2×2の4画面分割で、技術資料と検証メモ・AIを並べて作業できます。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 2×2の4画面分割</li>
+              <li>PDF直接書き込み ＆ Markdown技術メモ</li>
+              <li>3大AI（API）＆ 3大AI CLI統合ランチャー</li>
+              <li>CPU/GPU/LLM性能比較 ＆ 317資格試験対策</li>
+            </ul>
+          </div>
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         05. PERFORMANCE BENCHMARK OBSERVATORY & HEAD-TO-HEAD VS COMPARATOR
+         ==================================================================== -->
+    <section class="section" id="benchmarks">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 05 · PERFORMANCE BENCHMARKS</span>
+            <h2 class="section-title">性能ベンチマーク徹底比較 ＆ 並列VS検証ラボ</h2>
+            <p class="section-lead">
+              「同じLinuxカーネルなのに、なぜディストリ間でベンチマークや軽快さに差が出るのか？」
+              Phoronix 2026の傾向データを含む6つの性能軸（計算性能・アイドルRAM・起動時間・ゲーミング・コンテナ容量・デスクトップ環境別負荷）で比較します。
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar" id="bench-tab-bar" role="tablist" aria-label="ベンチマーク指標の切替">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-bench-tab="compute">
+            総合計算性能
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bench-tab="ram">
+            アイドルRAM消費
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bench-tab="boot">
+            コールド起動時間
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bench-tab="gaming">
+            ゲーミング性能
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bench-tab="container">
+            コンテナ容量
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-bench-tab="de">
+            デスクトップ環境別RAM
+          </button>
+        </div>
+
+        <div class="bench-layout">
+          <div class="chart-panel">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title" id="bench-chart-title">---</h3>
+                <div class="chart-meta" id="bench-chart-source">---</div>
+              </div>
+              <span class="mini-tag" id="bench-chart-dir">---</span>
+            </div>
+            <div class="chart-host" id="bench-chart-host"></div>
+          </div>
+
+          <div class="insight-panel">
+            <div class="callout-box">
+              <div class="callout-label">エンジニア視点の読み解き</div>
+              <h3>測定値の意味と体感差のリアル</h3>
+              <p id="bench-commentary">---</p>
+            </div>
+            <div class="callout-box is-teal">
+              <div class="callout-label">ベンチマーク条件の前提</div>
+              <h3>ハードウェアと設定で順位は変動します</h3>
+              <p>
+                Linuxの性能はCPU世代（AVX2/AVX-512対応有無）、ファイルシステム（ext4 vs Btrfs）、電源プロファイル、
+                デスクトップ環境によって変化します。本グラフは標準構成（Out-of-the-Box）での代表傾向を示しています。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Head-to-Head VS Comparator -->
+        <div class="vs-card" id="vs-comparator">
+          <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="section-num" style="margin-bottom:2px;">HEAD-TO-HEAD COMPARATOR</span>
+              <h3 style="font-size:1.25rem;">任意の2〜3ディストリビューション並列VS比較</h3>
+            </div>
+            <span class="mono" style="font-size:0.75rem; color:var(--ink-muted);">図鑑の「+ 比較に追加」ボタンともリアルタイム連動</span>
+          </div>
+
+          <div class="vs-selectors">
+            <div class="vs-select-wrap">
+              <label class="vs-select-label" for="vs-select-0">
+                <span class="vs-swatch" style="background:#c55315;"></span>比較対象 A
+              </label>
+              <select class="select-control" id="vs-select-0"></select>
+            </div>
+            <div class="vs-select-wrap">
+              <label class="vs-select-label" for="vs-select-1">
+                <span class="vs-swatch" style="background:#0f7162;"></span>比較対象 B
+              </label>
+              <select class="select-control" id="vs-select-1"></select>
+            </div>
+            <div class="vs-select-wrap">
+              <label class="vs-select-label" for="vs-select-2">
+                <span class="vs-swatch" style="background:#1c5ba3;"></span>比較対象 C（任意）
+              </label>
+              <select class="select-control" id="vs-select-2"></select>
+            </div>
+          </div>
+
+          <div class="vs-body-grid">
+            <div class="panel-inset" style="text-align:center;">
+              <div style="font-size:0.84rem; font-weight:700; margin-bottom:8px;">5軸特性オーバーレイ比較</div>
+              <div id="vs-radar-host"></div>
+            </div>
+            <div class="data-table-wrap" id="vs-table-host"></div>
+          </div>
+        </div>
+
+        <!-- 5 Technical Factors -->
+        <div style="margin-top:30px;">
+          <h3 style="font-size:1.1rem; margin-bottom:4px;">性能差を生む5つの技術的要因</h3>
+          <p style="font-size:0.88rem; color:var(--ink-secondary);">
+            同じLinuxカーネル上でもベンチマークと応答速度に差がつく根本メカニズム。
+          </p>
+          <div class="factors-grid" id="perf-factors-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06. INTERACTIVE DISTRO FINDER & PACKAGE COMMAND TRANSLATOR
+         ==================================================================== -->
+    <section class="section section-alt" id="tools">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 06 · INTERACTIVE LABS</span>
+            <h2 class="section-title">最適ディストリ診断 ＆ パッケージコマンド変換ラボ</h2>
+            <p class="section-lead">
+              あなたの用途・PCスペック・経験に合わせて31ディストリから最適な上位3候補をリアルタイム算出。
+              さらに主要8パッケージ管理システムのコマンド早見表もワンクリックでコピーできます。
+            </p>
+          </div>
+        </div>
+
+        <div class="finder-grid">
+          <div class="panel finder-form" aria-label="Linuxディストリビューション適性診断フォーム">
+            <h3 style="font-size:1.1rem;">4つの条件から最適OSを診断</h3>
+            <div class="finder-field">
+              <label for="finder-goal">1. 主な利用目的</label>
+              <select class="select-control" id="finder-goal" style="width:100%;">
+                <option value="daily">日常PC・Windows/Macからの乗り換え</option>
+                <option value="dev">プログラミング・AI・ソフトウェア開発</option>
+                <option value="gaming">PCゲーミング（Steam / Proton / 最新GPU）</option>
+                <option value="server">Webサーバー・VPS・自宅ラボ運用</option>
+                <option value="oldpc">古いノートPCの軽量再生（省メモリ最優先）</option>
+                <option value="container">Docker / Kubernetes・クラウドネイティブ基盤</option>
+                <option value="security">セキュリティ診断・CTF・匿名プライバシー</option>
+              </select>
+            </div>
+            <div class="finder-field">
+              <label for="finder-ram">2. 搭載メモリ（RAM）</label>
+              <select class="select-control" id="finder-ram" style="width:100%;">
+                <option value="16">16 GB 以上（最新・余裕あり）</option>
+                <option value="8" selected>8 GB（標準的な現代PC）</option>
+                <option value="4">4 GB（やや古めのノートPC / 軽量VPS）</option>
+                <option value="2">2 GB 以下（旧型PC・超省メモリ機）</option>
+              </select>
+            </div>
+            <div class="finder-field">
+              <label for="finder-exp">3. Linux操作の経験レベル</label>
+              <select class="select-control" id="finder-exp" style="width:100%;">
+                <option value="beginner">初心者（GUI中心で迷わず使いたい）</option>
+                <option value="intermediate" selected>中級者（CLIや基本設定に抵抗なし）</option>
+                <option value="advanced">上級者（最適化・宣言的構成・DIY歓迎）</option>
+              </select>
+            </div>
+            <div class="finder-field">
+              <label for="finder-release">4. アップデート方針の好み</label>
+              <select class="select-control" id="finder-release" style="width:100%;">
+                <option value="any" selected>こだわりなし（バランス重視）</option>
+                <option value="lts">長期安定・LTS重視（環境を変えたくない）</option>
+                <option value="rolling">ローリング最新重視（最新カーネル・最速機能）</option>
+                <option value="immutable">イミュータブル・宣言型（絶対に壊したくない）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="finder-results-list" id="finder-results" aria-live="polite"></div>
+        </div>
+
+        <div class="panel translator-card">
+          <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:12px;">
+            <div>
+              <span class="section-num" style="margin-bottom:2px;">COMMAND TRANSLATOR</span>
+              <h3 style="font-size:1.18rem;">主要8パッケージマネージャー横断コマンド変換表</h3>
+            </div>
+            <span class="mono" style="font-size:0.75rem; color:var(--ink-muted);">やりたい操作を選ぶと全系統のコマンドを一括変換</span>
+          </div>
+          <div class="chip-group" id="cmd-task-bar"></div>
+          <div class="cmd-grid" id="cmd-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         07. MASTERY QUIZ & CORE GLOSSARY
+         ==================================================================== -->
+    <section class="section" id="quiz-glossary">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 07 · QUIZ &amp; GLOSSARY</span>
+            <h2 class="section-title">理解度チェッククイズ（15問）＆ 核心用語辞典</h2>
+            <p class="section-lead">
+              シェア統計の正しい読み方、性能差の技術メカニズム、系統・コマンド知識を15問の4択クイズと32語の用語辞典で定着させます。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-topbar">
+            <div class="chip-group">
+              <button type="button" class="chip-btn is-active" data-quiz-cat="all">全分野 (15問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="share">シェア統計 (4問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="perf">性能・技術 (4問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="basics">基礎・系統 (3問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="ops">実務・運用 (4問)</button>
+            </div>
+            <div class="mono" style="display:flex; gap:14px; font-size:0.84rem; font-weight:700;">
+              <span id="quiz-counter">問題 1 / 15</span>
+              <span style="color:var(--accent);" id="quiz-score">正解 0 問</span>
+            </div>
+          </div>
+
+          <div class="quiz-progress-track">
+            <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%;"></div>
+          </div>
+
+          <div id="quiz-body"></div>
+        </div>
+
+        <div id="glossary-section">
+          <h3 style="font-size:1.22rem; margin-bottom:12px;">Linuxディストリビューション核心用語辞典（32語）</h3>
+          <div class="glossary-toolbar">
+            <input
+              type="search"
+              class="search-input"
+              id="glossary-search"
+              placeholder="用語を検索（例: Wayland, musl, BORE, OSTree, LTS, Proton）..."
+              aria-label="用語辞典を検索"
+            />
+          </div>
+          <div class="chip-group" id="glossary-cat-bar" style="margin-bottom:16px;"></div>
+          <div class="glossary-grid" id="glossary-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact Pre-Footer HisatorNotebook PR Strip
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div style="display:flex; align-items:center; gap:8px; margin-bottom:3px;">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span style="font-size:0.76rem; color:var(--ink-muted);">Windows / Android 対応 · 30言語</span>
+              </div>
+              <h3>Linux構築ログ・コマンド体系・資格学習を「自分だけの技術マップ」に — HisatorNotebook</h3>
+              <p>マインドマップ・PDF/Markdown編集・広告なし動画学習・3大AI＆AI CLI統合・317資格試験対策を1つに。無料で始められます。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       SITE FOOTER WITH REAL-TIME VISITOR COUNTER
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">Linuxディストリビューション完全図鑑</span>
+              <span class="brand-sub">Linux Distro Atlas</span>
+            </span>
+          </a>
+          <p>
+            Debian/Ubuntu・Red Hat/Fedora・Arch・SUSE・独立系・イミュータブルOSまで主要31ディストリビューションを網羅。
+            StatCounter・W3Techs・Valve Steam・Stack Overflow・DistroWatch・Phoronix等の2026年最新一次データをもとに、
+            シェア率・性能比較・系統樹・最適診断を1つにまとめたオープン技術リファレンスです。
+          </p>
+        </div>
+
+        <!-- Real-Time Visitor Counter Card -->
+        <div class="visitor-counter-card" aria-label="来客数カウンター">
+          <div class="vc-header">
+            <h2 class="vc-title">来客数カウンター (Visitor Counter)</h2>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計中...</span>
+            </span>
+          </div>
+          <div class="vc-stats-grid">
+            <div class="vc-stat">
+              <span class="vc-stat-label">累計来客数</span>
+              <span class="vc-stat-num" id="footer-visitor-count">---</span>
+              <span class="vc-stat-sub">TOTAL VISITORS</span>
+            </div>
+            <div class="vc-stat">
+              <span class="vc-stat-label">本日の来客数</span>
+              <span class="vc-stat-num" id="footer-today-count">---</span>
+              <span class="vc-stat-sub" id="vc-today-date">JST TODAY</span>
+            </div>
+            <div class="vc-stat">
+              <span class="vc-stat-label">あなたの訪問</span>
+              <span class="vc-stat-num" id="personal-visit-count">1</span>
+              <span class="vc-stat-sub">YOUR VISITS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Linuxディストリビューション完全図鑑 — Published on GitHub Pages</span>
+        <div class="footer-links">
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">
+            <span>HisatorNotebook</span>
+            <span class="sponsor-pr-badge" style="font-size:0.62rem; padding:1px 5px;">広告</span>
+          </a>
+          <a href="https://github.com/PG-Darksan/linux-distro-atlas" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#top">ページ先頭へ ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       DISTRO DETAIL MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-backdrop" hidden>
+    <div class="detail-modal" role="dialog" aria-modal="true" aria-label="ディストリビューション詳細">
+      <div id="detail-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       GLOBAL SEARCH MODAL (Cmd+K / Ctrl+K)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="search-backdrop" hidden>
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="サイト内検索">
+      <div class="search-modal-head">
+        <input
+          type="search"
+          class="search-modal-input"
+          id="global-search-input"
+          placeholder="ディストリ名・用語を検索（例: CachyOS, NixOS, Wayland, Btrfs, Alpine）..."
+        />
+        <button type="button" class="btn btn-secondary btn-xs" id="search-close-btn">ESC</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./charts.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
