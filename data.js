@@ -1558,11 +1558,11 @@ window.LINUX_ATLAS_DATA = {
   benchmarks: {
     suites: {
       compute: {
-        title: "総合計算性能（Phoronix 2026 マルチディストリ幾何平均指数）",
+        title: "総合計算性能の目安指数（Ubuntu ≒ 100）",
         unit: " pts",
         direction: "higher",
         directionLabel: "数値が高いほど高速（基準: 100）",
-        source: "参考：Phoronix 2026年各種ベンチマーク（Ryzen 9 / Core Ultra環境・幾何平均傾向を正規化）",
+        source: "目安値：Phoronix などの公開ベンチマーク（Ryzen 9 / Core Ultra環境）の傾向を正規化した参考値。個別の実測値ではない",
         maxVal: 108,
         bars: [
           { label: "CachyOS (x86-64-v4 + LTO + BORE)", value: 104.8, color: "#c55315", highlight: true, note: "コンパイラ最適化＋最新カーネルで総合首位" },
@@ -1583,7 +1583,7 @@ window.LINUX_ATLAS_DATA = {
         unit: " MB",
         direction: "lower",
         directionLabel: "数値が低いほど軽量・旧PC向き",
-        source: "標準インストール・起動直後（アプリ未起動・64bit環境）の代表実測レンジ",
+        source: "標準インストール・起動直後（アプリ未起動・64bit環境）の代表的な目安値",
         maxVal: 1300,
         bars: [
           { label: "Alpine Linux (CLI / OpenRC)", value: 45, color: "#0f7162", highlight: true, note: "musl + BusyBoxの極限軽量" },
@@ -1606,7 +1606,7 @@ window.LINUX_ATLAS_DATA = {
         unit: " 秒",
         direction: "lower",
         directionLabel: "数値が短いほど高速起動",
-        source: "標準構成・UEFI/NVMe SSD環境（systemd-analyze / 実測傾向値）",
+        source: "標準構成・UEFI/NVMe SSD環境の目安値（systemd-analyze の傾向）",
         maxVal: 16,
         bars: [
           { label: "Alpine Linux (OpenRC / CLI)", value: 4.5, color: "#0f7162", highlight: true, note: "最小サービスで一瞬" },
@@ -1628,7 +1628,7 @@ window.LINUX_ATLAS_DATA = {
         unit: " pts",
         direction: "higher",
         directionLabel: "数値が高いほどFPS・滑らかさ優秀",
-        source: "最新Mesa/Vulkan/カーネルスケジューラ/Gamescope対応に基づく総合指数",
+        source: "最新Mesa/Vulkan/カーネルスケジューラ/Gamescope対応に基づく目安の総合指数",
         maxVal: 108,
         bars: [
           { label: "CachyOS (BORE / sched_ext)", value: 104, color: "#c55315", highlight: true, note: "1% Low FPSと入力遅延で最優秀" },
