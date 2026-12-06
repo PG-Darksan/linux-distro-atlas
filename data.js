@@ -13,8 +13,8 @@ window.LINUX_ATLAS_DATA = {
       idx: "L6",
       name: "デスクトップ環境（DE / WM）",
       tag: "UI & RAMに最大影響",
-      title: "画面の見た目と操作性・アイドルRAM消費を決める最上位層",
-      desc: "Windows風のタスクバー型（Cinnamon / KDE Plasma）、モダン統合型（GNOME / COSMIC）、超軽量型（Xfce / LXQt）、キーボード特化タイル型（Hyprland / Sway）に分かれます。実は同じディストリでも、DEを選ぶだけでアイドル時メモリ消費が200MB〜1.2GBと5倍以上変わります。",
+      title: "画面の見た目・操作性・アイドルRAM消費を決める最上層",
+      desc: "Windows風のタスクバー型（Cinnamon / KDE Plasma）、モダン統合型（GNOME / COSMIC）、超軽量型（Xfce / LXQt）、キーボード特化タイル型（Hyprland / Sway）に分かれる。同じディストリでもDE次第でアイドル時メモリ消費が200MB〜1.2GBと5倍以上変わる。",
       examples: ["GNOME 50", "KDE Plasma 6", "Cinnamon", "Xfce", "COSMIC (Rust)", "Hyprland", "LXQt"]
     },
     {
@@ -23,7 +23,7 @@ window.LINUX_ATLAS_DATA = {
       name: "ディスプレイサーバー / 音声基盤",
       tag: "Wayland / PipeWire",
       title: "描画・HDR・可変リフレッシュレート・低遅延オーディオを制御",
-      desc: "2026年現在、Ubuntu / Fedora / Arch / KDE / GNOME の標準は Wayland + PipeWire へ完全移行しました。古いX11に比べ、セキュリティ隔離・マルチモニタ異倍率スケーリング・HDR・ゲーミングのフレームペーシングが大きく改善しています。",
+      desc: "2026年現在、Ubuntu / Fedora / Arch / KDE / GNOME の標準は Wayland + PipeWire へ完全移行した。古いX11に比べ、セキュリティ隔離・マルチモニタ異倍率スケーリング・HDR・ゲーミングのフレームペーシングが大きく改善している。",
       examples: ["Wayland", "X.Org (X11)", "PipeWire", "Mesa / Vulkan", "NVIDIA Open Kernel"]
     },
     {
@@ -31,8 +31,8 @@ window.LINUX_ATLAS_DATA = {
       idx: "L4",
       name: "パッケージ管理 ＆ 配布フォーマット",
       tag: "APT / DNF / pacman / Nix",
-      title: "ソフトの入手・更新速度・依存関係の解決方式を規定する中核機能",
-      desc: "ディストリビューションの個性が最も強く表れる層です。固定リリースで安定重視の APT/DNF、ローリングで最新を追う pacman、宣言的かつロールバック自在な Nix、そしてディストリ横断で動くコンテナ型アプリ配布（Flatpak / Snap / AppImage）が組み合わさります。",
+      title: "ソフトの入手・更新速度・依存関係の解決方式を決める中核機能",
+      desc: "ディストリの個性が最も表れる層。固定リリースで安定重視の APT/DNF、ローリングで最新を追う pacman、宣言的でロールバック自在な Nix、ディストリ横断のコンテナ型配布（Flatpak / Snap / AppImage）がある。",
       examples: ["APT (.deb)", "DNF (.rpm)", "pacman + AUR", "Zypper", "APK", "Nix", "Flatpak", "Snap"]
     },
     {
@@ -41,7 +41,7 @@ window.LINUX_ATLAS_DATA = {
       name: "Initシステム ＆ サービス管理",
       tag: "systemd / OpenRC / runit",
       title: "起動プロセス・並列デーモン起動・ログ・タイマーを統括する PID 1",
-      desc: "現在の主要ディストリの9割以上が systemd を採用し、起動並列化・cgroups連携・統一コマンド（systemctl / journalctl）を実現しています。一方、Alpine（OpenRC）や Void（runit）は極限の軽量性とUNIX哲学の単純さを重視して非systemdを採用します。",
+      desc: "主要ディストリの9割以上が systemd を採用し、起動並列化・cgroups連携・統一コマンド（systemctl / journalctl）を実現。Alpine（OpenRC）や Void（runit）は極限の軽量性とUNIX哲学の単純さを重視し、非systemdを採用する。",
       examples: ["systemd", "OpenRC", "runit", "SysVinit", "s6"]
     },
     {
@@ -50,7 +50,7 @@ window.LINUX_ATLAS_DATA = {
       name: "C標準ライブラリ ＆ ユーザーランド",
       tag: "glibc vs musl / GNU vs BusyBox",
       title: "あらゆるアプリが呼び出す基礎ライブラリとコンパイラ最適化",
-      desc: "通常は GNU C Library (glibc) + GNU Coreutils が使われ、商用ソフトやSteamゲームとの互換性を支えます。Alpine は軽量な musl + BusyBox で5MiB台のコンテナを実現。また CachyOS のように x86-64-v3/v4 命令や LTO で再ビルドすることで同一カーネル上でも数%の性能向上を引き出します。",
+      desc: "通常は GNU C Library (glibc) + GNU Coreutils で、商用ソフトやSteamゲームとの互換性を支える。Alpine は軽量な musl + BusyBox で5MiB台のコンテナを実現。CachyOS のように x86-64-v3/v4 命令や LTO で再ビルドすると、同一カーネルでも数%の性能向上が得られる。",
       examples: ["glibc", "musl libc", "GNU Coreutils", "BusyBox", "uutils (Rust)", "GCC 15/16 · LLVM"]
     },
     {
@@ -59,7 +59,7 @@ window.LINUX_ATLAS_DATA = {
       name: "Linuxカーネル ＆ ファイルシステム",
       tag: "Linux 6.12 LTS – 7.3 · ext4 / Btrfs",
       title: "CPUスケジューリング・メモリ管理・ドライバ・I/Oを担う心臓部",
-      desc: "すべてのディストリビューションが共有する中核ですが、採用バージョン（長期安定6.12 LTSか最新7.xか）、CPUスケジューラ（標準EEVDFか、低遅延BORE / sched_extか）、既定ファイルシステム（高速なext4/XFSか、スナップショット対応のBtrfsか）の選択が性能と安定性を左右します。",
+      desc: "全ディストリが共有する中核。採用バージョン（長期安定6.12 LTSか最新7.xか）、CPUスケジューラ（標準EEVDFか、低遅延BORE / sched_extか）、既定ファイルシステム（高速なext4/XFSか、スナップショット対応のBtrfsか）の選択が性能と安定性を左右する。",
       examples: ["Linux 7.3 (最新)", "Linux 6.12 LTS", "EEVDF / BORE / sched_ext", "ext4", "Btrfs", "XFS", "ZFS"]
     }
   ],
@@ -73,25 +73,25 @@ window.LINUX_ATLAS_DATA = {
         category: "Webサーバー（特定可能分）",
         leader: "Ubuntu",
         value: "15.2%",
-        note: "W3Techs 2026年12月。全Linuxサイト中（76.6%はコンテナ等でOS非公開）。特定可能分に限ると約66%。"
+        note: "W3Techs 2026年12月。全Linuxサイト中（76.6%はコンテナ等でOS非公開）。特定可能分に限ると約66%"
       },
       {
         category: "Steam Linuxゲーマー",
         leader: "SteamOS Holo",
         value: "22.83%",
-        note: "Steam調査 2026年6月。2位CachyOS (14.03%)・3位Arch (8.86%)とArch系上位3種で45.72%。"
+        note: "Steam調査 2026年6月。2位CachyOS (14.03%)・3位Arch (8.86%)、Arch系上位3種で45.72%"
       },
       {
         category: "開発者利用（個人・業務）",
         leader: "Ubuntu",
         value: "27.7%",
-        note: "Stack Overflow調査。2位WSL (17.1%)、3位Debian (9.8%)。業務比率のみRHELが個人の2倍超。"
+        note: "Stack Overflow調査。2位WSL (17.1%)、3位Debian (9.8%)。業務比率のみRHELが個人の2倍超"
       },
       {
         category: "検索・調査注目度",
         leader: "CachyOS",
         value: "3,407 hits/日",
-        note: "DistroWatch 2026年6ヶ月平均。公式注記の通り「関心度」であり実稼働シェアとは別指標。"
+        note: "DistroWatch 2026年6ヶ月平均。公式注記の通り「関心度」で、実稼働シェアとは別指標"
       }
     ],
     datasets: {
@@ -126,20 +126,20 @@ window.LINUX_ATLAS_DATA = {
           {
             tone: "accent",
             label: "デスクトップの現在地",
-            title: "4%台後半が定着、ChromeOS含め実質5.5%超へ",
-            body: "2022年の2.76%から4年間でおよそ1.6倍に拡大。Cloudflare Radar（2026年8–10月）でも人間によるデスクトップWebトラフィックの4.45%（自動Botを含めると6.65%）をLinuxが占めています。"
+            title: "4%台後半が定着、ChromeOS含め実質5.5%超",
+            body: "2022年の2.76%から4年で約1.6倍に拡大。Cloudflare Radar（2026年8–10月）でも、人間によるデスクトップWebトラフィックの4.45%（自動Botを含めると6.65%）をLinuxが占める。"
           },
           {
             tone: "teal",
             label: "全デバイス統合で見る真実",
             title: "Linuxカーネルは世界最大のOS基盤（Android 36.21%）",
-            body: "スマホ・タブレット・PCを統合した全デバイスOSシェアでは、Linuxカーネル上で動くAndroidが36.21%で圧倒的1位。さらにTOP500スパコンの100%もLinuxです。"
+            body: "スマホ・タブレット・PCを合わせた全デバイスOSシェアでは、Linuxカーネル上で動くAndroidが36.21%で1位。TOP500スパコンの100%もLinux。"
           },
           {
             tone: "warn",
             label: "統計を読む際の注意点",
             title: "StatCounterは「インストール台数」ではなく「Web閲覧比率」",
-            body: "ユーザーエージェント文字列の集計であるため、ディストリビューションごとの細分化はされず、プライバシー重視ブラウザ（UA偽装）やオフライン環境は含まれません。"
+            body: "ユーザーエージェント文字列の集計のため、ディストリごとの細分化はなく、UA偽装のプライバシー重視ブラウザやオフライン環境も含まれない。"
           }
         ]
       },
@@ -167,19 +167,19 @@ window.LINUX_ATLAS_DATA = {
             tone: "teal",
             label: "なぜ76.6%が「ディストリ不明」なのか？",
             title: "コンテナ・CDN・セキュリティヘッダ非表示の影響",
-            body: "W3TechsのLinuxサイトのうち76.6%はディストリ名を特定できません。Docker/Kubernetes（本番クラスタの96%がLinux）やCloudflare等のCDN経由、HTTPヘッダのOS情報隠蔽が標準化したためです。"
+            body: "W3TechsのLinuxサイトのうち76.6%はディストリ名を特定できない。Docker/Kubernetes（本番クラスタの96%がLinux）、Cloudflare等のCDN経由、HTTPヘッダのOS情報隠蔽が標準化したため。"
           },
           {
             tone: "accent",
             label: "特定可能サーバーの勢力図",
             title: "Debian系（Ubuntu + Debian）が特定可能分の約9割",
-            body: "OS判別できる公開Webサーバーに限れば、Ubuntu（15.2%）とDebian（5.1〜6.1%）の2強が圧倒的。一方、RHEL・Rocky・Alma・Amazon Linuxは企業内プライベート基盤やAWS内部での比率が公開Webより遥かに高い点に注意が必要です。"
+            body: "OS判別できる公開Webサーバーでは、Ubuntu（15.2%）とDebian（5.1〜6.1%）の2強。RHEL・Rocky・Alma・Amazon Linuxは、企業内プライベート基盤やAWS内部での比率が公開Webより遥かに高い点に注意。"
           },
           {
             tone: "warn",
             label: "CentOS終了後の移行",
             title: "AlmaLinux / Rocky Linux への移行が進行中",
-            body: "CentOS Linux 7のEOL後、Webサーバー上のCentOS比率は2025年10月の1.9%から2026年末には0.9%まで半減。後継のRHEL互換クローン（Alma / Rocky）やUbuntu LTSへ着実に移行しています。"
+            body: "CentOS Linux 7のEOL後、Webサーバー上のCentOS比率は2025年10月の1.9%から2026年末には0.9%に半減。後継のRHEL互換クローン（Alma / Rocky）やUbuntu LTSへ移行している。"
           }
         ]
       },
@@ -205,13 +205,13 @@ window.LINUX_ATLAS_DATA = {
             tone: "accent",
             label: "2026年最大のトレンド",
             title: "Steam全体のLinux比率が5%突破（3月5.33%・11月4.18%）",
-            body: "Proton互換層の成熟とSteam Deck普及により、Steam上のLinux比率はmacOS（2.25%）の約2倍に達しました。2026年3月には史上初めて5%の大台を突破しています。"
+            body: "Proton互換層の成熟とSteam Deck普及で、Steam上のLinux比率はmacOS（2.25%）の約2倍に。2026年3月には史上初めて5%を突破した。"
           },
           {
             tone: "teal",
             label: "Arch系とイミュータブル系の躍進",
-            title: "上位3種（SteamOS + CachyOS + Arch）で45.72%を占有",
-            body: "最新GPUドライバ（Mesa/Vulkan）と最新カーネルの恩恵が大きいゲーム領域では、サーバーで最強のUbuntu/Debianを抑え、Arch系とイミュータブルなBazziteが主役になっています。"
+            title: "上位3種（SteamOS + CachyOS + Arch）で45.72%",
+            body: "最新GPUドライバ（Mesa/Vulkan）と最新カーネルの恩恵が大きいゲーム領域では、サーバー最強のUbuntu/Debianを抑え、Arch系とイミュータブルなBazziteが主役。"
           }
         ]
       },
@@ -237,13 +237,13 @@ window.LINUX_ATLAS_DATA = {
             tone: "teal",
             label: "開発現場のデファクト",
             title: "Ubuntu（27.7%）＋ WSL（17%）がエンジニアの主力",
-            body: "クラウド環境・CI/CD（GitHub Actions等）・Dockerベースイメージとの一致度が高いため、開発者の約3割がUbuntuを日常利用。Windows機でもWSL経由でLinuxツールを使う層が17%に達します。"
+            body: "クラウド環境・CI/CD（GitHub Actions等）・Dockerベースイメージとの一致度が高く、開発者の約3割がUbuntuを日常利用。Windows機でもWSL経由でLinuxツールを使う層が17%。"
           },
           {
             tone: "accent",
             label: "個人と業務のギャップ",
             title: "Archは個人（8.0%）、RHELは企業業務（4.9%）で突出",
-            body: "最新パッケージとカスタマイズ性を楽しめるArch Linuxは個人・学習者（11.6%）に絶大な人気を誇る一方、長期サポートと認証が求められる本番企業環境ではRHEL系の業務比率が逆転します。"
+            body: "最新パッケージとカスタマイズ性が魅力のArch Linuxは個人・学習者（11.6%）に人気。一方、長期サポートと認証が求められる企業の本番環境ではRHEL系の業務比率が逆転する。"
           }
         ]
       },
@@ -270,13 +270,13 @@ window.LINUX_ATLAS_DATA = {
             tone: "warn",
             label: "最重要リテラシー",
             title: "DistroWatch順位 ≠ 実稼働シェア！",
-            body: "DistroWatch公式も明記している通り、この数値は「サイト内で各ディストリの解説ページが1日に何回開かれたか」です。定番すぎるUbuntuが9位に沈み、話題の新興OS（CachyOS等）が首位になる「調べたい熱量」の指標です。"
+            body: "DistroWatch公式も明記する通り、この数値は「サイト内で各ディストリの解説ページが1日に何回開かれたか」。定番のUbuntuは9位、話題の新興OS（CachyOS等）が首位になる「調べたい熱量」の指標。"
           },
           {
             tone: "teal",
             label: "それでも価値ある先行指標",
             title: "CachyOSの1位はSteamゲーマー2位（14.03%）と連動",
-            body: "単なる一時ブームではなく、2026年のCachyOSはDistroWatch 1位とSteamシェア2位の両方で裏付けられており、デスクトップLinuxの勢力図が実際に動いていることを示しています。"
+            body: "一時的なブームではなく、2026年のCachyOSはDistroWatch 1位とSteamシェア2位の両方で裏付けられ、デスクトップLinuxの勢力図が実際に動いていることを示す。"
           }
         ]
       }
@@ -297,7 +297,7 @@ window.LINUX_ATLAS_DATA = {
     ],
     nodes: [
       // Root Kernel
-      { id: "kernel-root", label: "Linux Kernel", year: "1991", family: "all", x: 18, y: 245, w: 132, desc: "Linus Torvaldsが1991年に公開。全ディストリビューションの共通基盤。" },
+      { id: "kernel-root", label: "Linux Kernel", year: "1991", family: "all", x: 18, y: 245, w: 132, desc: "Linus Torvaldsが1991年に公開。全ディストリビューションの共通基盤" },
 
       // Debian branch
       { id: "debian", distroId: "debian", label: "Debian", year: "1993", family: "debian", x: 196, y: 78, w: 118 },
@@ -310,7 +310,7 @@ window.LINUX_ATLAS_DATA = {
       { id: "zorin", distroId: "zorin-os", label: "Zorin / elementary", year: "2009", family: "debian", x: 564, y: 86, w: 172 },
 
       // Red Hat branch
-      { id: "redhat-root", label: "Red Hat Linux", year: "1994", family: "redhat", x: 196, y: 205, w: 138, desc: "RPMパッケージ形式を生んだ商業Linuxの先駆者。2003年にFedoraとRHELへ分離。" },
+      { id: "redhat-root", label: "Red Hat Linux", year: "1994", family: "redhat", x: 196, y: 205, w: 138, desc: "RPMパッケージ形式を生んだ商業Linuxの先駆者。2003年にFedoraとRHELへ分離" },
       { id: "fedora", distroId: "fedora", label: "Fedora", year: "2003", family: "redhat", x: 374, y: 184, w: 118 },
       { id: "rhel", distroId: "rhel", label: "RHEL", year: "2000", family: "redhat", x: 374, y: 232, w: 118 },
       { id: "bazzite", distroId: "bazzite", label: "Atomic / Bazzite", year: "2023", family: "redhat", x: 564, y: 170, w: 166 },
@@ -396,15 +396,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 97,
       shareNote: "Webサーバー1位 (15.2%) / 開発者1位 (27.7%)",
       scores: { performance: 82, lightness: 58, stability: 92, freshness: 78, ease: 94, share: 100 },
-      tagline: "世界最大の利用者と情報量を誇るLinuxの標準基準。デスクトップからクラウド、AI開発基盤まで万能に対応。",
+      tagline: "世界最大の利用者と情報量を持つLinuxの標準基準。デスクトップからクラウド、AI開発基盤まで対応",
       pros: [
-        "日本語情報・Stack Overflow回答・商用ソフト公式対応が圧倒的に豊富",
+        "日本語情報・Stack Overflow回答・商用ソフト公式対応が豊富",
         "LTSは5年無料（Ubuntu Proで最大12年）の長期セキュリティ保証",
         "クラウド・WSL・GPU（CUDA/ROCm）対応の基準環境として最初に整備される"
       ],
       cons: [
         "Snapパッケージの初回起動遅延や強制適用に好みが分かれる",
-        "GNOME標準のアイドルメモリ消費は約1.1〜1.2GBとやや重め"
+        "GNOME標準のアイドルメモリ消費は約1.1〜1.2GBとやや重い"
       ],
       bestFor: "初めてのLinux、AI/機械学習開発、AWS/GCPクラウドサーバー、仕事で確実に動く環境",
       sampleCmd: "sudo apt update && sudo apt install neovim",
@@ -434,15 +434,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 94,
       shareNote: "Webサーバー2位 (5.7%) / 開発者3位 (9.8%)",
       scores: { performance: 80, lightness: 86, stability: 98, freshness: 62, ease: 78, share: 92 },
-      tagline: "UbuntuやMintなど無数の派生を生んだ源流。厳格なフリーソフトウェア哲学と岩盤の安定性でサーバー界を支える。",
+      tagline: "UbuntuやMintなど無数の派生を生んだ源流。厳格なフリーソフトウェア哲学と安定性でサーバー界を支える",
       pros: [
         "余計な常駐サービスがなく、最小サーバー構成は200MB RAMで稼働",
-        "企業依存のないコミュニティ民主運営で方針がブレない",
-        "Docker公式イメージやRaspberry Pi等の基盤として圧倒的信頼"
+        "企業に依存しないコミュニティ運営で方針がぶれない",
+        "Docker公式イメージやRaspberry Pi等の基盤として信頼が厚い"
       ],
       cons: [
         "安定性重視のため、リリース後半はパッケージやカーネルが古くなる",
-        "最新GPUや最新Wi-FiチップはBackportsカーネル導入が必要な場合あり"
+        "最新GPUや最新Wi-FiチップはBackportsカーネルの導入が必要な場合あり"
       ],
       bestFor: "長期安定サーバー、自宅ラボ、軽量カスタムデスクトップ、コンテナ基盤",
       sampleCmd: "sudo apt update && sudo apt install curl git",
@@ -472,14 +472,14 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 96,
       shareNote: "Steam Linux 4位 (7.90%) / DistroWatch 2位",
       scores: { performance: 78, lightness: 76, stability: 92, freshness: 68, ease: 98, share: 88 },
-      tagline: "Windowsからの移行先として世界中で最も愛されるデスクトップOS。直感的なCinnamon UIと丁寧な初期設定が魅力。",
+      tagline: "Windowsからの移行先として最も人気のデスクトップOS。直感的なCinnamon UIと丁寧な初期設定が特徴",
       pros: [
-        "タスクバーとスタートメニュー構造がWindowsに近く学習コストが最小",
-        "Snapを標準排除しFlatpak統合・Timeshiftバックアップを標準搭載",
+        "タスクバーとスタートメニューの構造がWindowsに近く、学習コストが最小",
+        "Snapを標準で排除し、Flatpak統合・Timeshiftバックアップを標準搭載",
         "Ubuntu LTSの豊富なパッケージと互換性を保ちつつ軽快に動作"
       ],
       cons: [
-        "Wayland完全対応や最新カーネル導入はFedora/Arch勢より保守的",
+        "Wayland完全対応や最新カーネル導入はFedora/Archより保守的",
         "サーバー用途ではなく純粋なデスクトップ向け設計"
       ],
       bestFor: "Windows 10/11からの乗り換え、Linux入門者、家族用・事務用PC",
@@ -510,15 +510,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 99,
       shareNote: "開発者 個人4.8% / DistroWatch 7位",
       scores: { performance: 85, lightness: 64, stability: 86, freshness: 94, ease: 86, share: 82 },
-      tagline: "Linus Torvalds自身も愛用する先端Linuxの代表格。最新カーネル・Wayland・PipeWire・GCCを安定品質で最速投入。",
+      tagline: "Linus Torvalds自身も愛用する先端Linuxの代表格。最新カーネル・Wayland・PipeWire・GCCを安定品質でいち早く投入",
       pros: [
-        "最新技術（Linux 7.x / GCC 16 / GNOME 50 / DNF5）をいち早く安定体験",
-        "SELinuxが初期有効化され、企業品質のセキュリティとRHEL互換知識が得られる",
-        "素のGNOMEとKDE Plasma 6の完成度が極めて高い"
+        "最新技術（Linux 7.x / GCC 16 / GNOME 50 / DNF5）をいち早く安定体験できる",
+        "SELinuxが初期有効で、企業品質のセキュリティとRHEL互換の知識が得られる",
+        "素のGNOMEとKDE Plasma 6の完成度が高い"
       ],
       cons: [
-        "各バージョンのサポート期間は約13ヶ月と短く年1〜2回のアップグレードが必要",
-        "標準BtrfsのCoWオーバーヘッドにより一部ディスクI/O計測でext4勢に一歩譲る"
+        "各バージョンのサポートは約13ヶ月と短く、年1〜2回のアップグレードが必要",
+        "標準BtrfsのCoWオーバーヘッドで、一部のディスクI/O計測ではext4勢にやや劣る"
       ],
       bestFor: "ソフトウェア開発者、最新ハードウェア利用者、RHEL系の学習、モダンデスクトップ",
       sampleCmd: "sudo dnf upgrade --refresh && sudo dnf install podman",
@@ -535,11 +535,11 @@ window.LINUX_ATLAS_DATA = {
       releaseLabel: "ローリングリリース",
       founded: 2021,
       latestVersion: "Rolling (Linux 7.3+)",
-      de: "KDE Plasma 6 / GNOME / Hyprland等選択",
+      de: "KDE Plasma 6 / GNOME / Hyprland等から選択",
       pkg: "pacman + CachyOS最適化Repo + AUR",
       init: "systemd",
       libc: "glibc (x86-64-v3/v4最適化)",
-      fs: "Btrfs / ext4 / XFS / ZFS選択",
+      fs: "Btrfs / ext4 / XFS / ZFSから選択",
       minRamGb: 2,
       idleRamMb: 560,
       bootSec: 8.1,
@@ -548,15 +548,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 104,
       shareNote: "Steam Linux 2位 (14.03%) / DistroWatch 1位 (3,407/日)",
       scores: { performance: 99, lightness: 84, stability: 78, freshness: 98, ease: 80, share: 84 },
-      tagline: "2026年の性能王者。全パッケージをx86-64-v3/v4＋LTOで再コンパイルし、BOREスケジューラで最高速と滑らかさを両立。",
+      tagline: "2026年の性能王者。全パッケージをx86-64-v3/v4＋LTOで再コンパイルし、BOREスケジューラで最高速と滑らかさを両立",
       pros: [
-        "Phoronix 2026の多数のベンチマークで総合幾何平均トップを記録（Ubuntu比+3〜5%）",
-        "BORE / sched_extカーネルにより高負荷下でもデスクトップ応答とゲーム1% Low FPSが優秀",
-        "GUIインストーラ（Calamares）とゲーム一括導入ツールを備えArchより遥かに導入が簡単"
+        "Phoronix 2026の多数のベンチマークで総合幾何平均トップ（Ubuntu比+3〜5%）",
+        "BORE / sched_extカーネルにより、高負荷下でもデスクトップ応答とゲーム1% Low FPSが優秀",
+        "GUIインストーラ（Calamares）とゲーム一括導入ツールを備え、Archより導入が簡単"
       ],
       cons: [
-        "ローリングリリース特有の定期更新管理と最新変更への追従が必要",
-        "Haswell以前（AVX2非対応）の古いCPUではv3/v4最適化リポジトリの恩恵が薄い"
+        "ローリングリリース特有の定期更新管理と、最新変更への追従が必要",
+        "Haswell以前（AVX2非対応）の古いCPUでは、v3/v4最適化リポジトリの恩恵が薄い"
       ],
       bestFor: "最高性能を引き出したいPC、Linuxゲーミング、最新Ryzen/Core Ultra環境",
       sampleCmd: "sudo pacman -Syu && paru -S cachyos-gaming-meta",
@@ -586,15 +586,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 101,
       shareNote: "Steam Linux 3位 (8.86%) / 開発者 個人8.0%・学習者11.6%",
       scores: { performance: 94, lightness: 92, stability: 74, freshness: 100, ease: 46, share: 86 },
-      tagline: "「シンプル・最新・ユーザー中心」を貫く上級者の聖地。世界最高峰のArch Wikiと巨大コミュニティリポジトリAURを擁する。",
+      tagline: "「シンプル・最新・ユーザー中心」を貫く上級者の聖地。Arch Wikiと巨大コミュニティリポジトリAURを擁する",
       pros: [
-        "不要なソフトを一切含まない最小環境から自分の手で完璧に構築できる",
-        "AURによりほぼすべてのオープンソース＆サードパーティ製ソフトが即導入可能",
+        "不要なソフトを含まない最小環境から、自分の手で構築できる",
+        "AURにより、ほぼすべてのオープンソース＆サードパーティ製ソフトを即導入できる",
         "Arch Wikiは全Linuxユーザーにとって最も充実した技術ドキュメント"
       ],
       cons: [
-        "初期構築はCUIベース（archinstallで簡易化は可能）で知識が必須",
-        "手動介入が必要なアップデート告知を定期確認する運用リテラシーが必要"
+        "初期構築はCUIベース（archinstallで簡易化は可能）で、知識が必須",
+        "手動介入が必要なアップデート告知を定期的に確認する運用リテラシーが必要"
       ],
       bestFor: "Linuxの内部構造を深く学びたい人、Hyprland等の独自環境構築、最新ソフト追求派",
       sampleCmd: "sudo pacman -Syu && pacman -Ss ripgrep",
@@ -624,15 +624,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 102,
       shareNote: "Steam Linux 1位 (22.83%) — Linuxゲーミング成長の起爆剤",
       scores: { performance: 92, lightness: 78, stability: 90, freshness: 88, ease: 92, share: 90 },
-      tagline: "Steam Deckを動かすValve公式ゲーミングOS。コンソール機並みの手軽さとProton互換層でLinuxゲーム市場を一変させた。",
+      tagline: "Steam Deckを動かすValve公式ゲーミングOS。コンソール機並みの手軽さとProton互換層でLinuxゲーム市場を一変させた",
       pros: [
         "Gamescopeコンポジタによる極低遅延・フレームレート制限・FSR統合",
-        "ルートFS読み取り専用（イミュータブル）＋A/Bパーティションで更新破損に強い",
-        "デスクトップモードへ切り替えればフル機能のKDE Plasma PCとして使える"
+        "ルートFS読み取り専用（イミュータブル）＋A/Bパーティションで、更新破損に強い",
+        "デスクトップモードへ切り替えれば、フル機能のKDE Plasma PCとして使える"
       ],
       cons: [
         "汎用デスクトップPC（特にNVIDIA GPU環境）向けの公式対応範囲は限定的",
-        "システム領域への直接pacman導入はOS更新でリセットされるためFlatpak主体"
+        "システム領域への直接pacman導入はOS更新でリセットされるため、Flatpak主体"
       ],
       bestFor: "Steam Deckおよび携帯ゲーミングPC、リビング用コンソール風ゲーム専用機",
       sampleCmd: "flatpak install flathub com.heroicgameslauncher.hgl",
@@ -662,15 +662,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 101,
       shareNote: "Steam Linux 5位 (7.28%) — デスクトップ版SteamOSの筆頭",
       scores: { performance: 90, lightness: 70, stability: 94, freshness: 92, ease: 90, share: 76 },
-      tagline: "SteamOS体験をあらゆるデスクトップPC・NVIDIA GPU・携帯PCへ。壊れにくいOCIコンテナ型イミュータブルOS。",
+      tagline: "SteamOS体験をあらゆるデスクトップPC・NVIDIA GPU・携帯PCへ。壊れにくいOCIコンテナ型イミュータブルOS",
       pros: [
-        "NVIDIAドライバ・Steam・Lutris・HDR・コントローラ設定が最初から完結",
-        "OSイメージ単位で原子的更新＆ワンクリックで前回バージョンへ巻き戻し可能",
-        "Distrobox標準搭載でUbuntu/ArchのCLIツールも安全に併用できる"
+        "NVIDIAドライバ・Steam・Lutris・HDR・コントローラ設定が最初から揃う",
+        "OSイメージ単位で原子的に更新でき、ワンクリックで前バージョンへ巻き戻せる",
+        "Distrobox標準搭載で、Ubuntu/ArchのCLIツールも安全に併用できる"
       ],
       cons: [
-        "従来の「sudo dnf install」感覚とは異なるイミュータブル運用への慣れが必要",
-        "初回イメージ取得や更新ダウンロード容量がやや大きい"
+        "従来の「sudo dnf install」とは異なるイミュータブル運用に慣れが必要",
+        "初回イメージ取得や更新のダウンロード容量がやや大きい"
       ],
       bestFor: "NVIDIA含むゲーミングデスクトップPC、ROG Ally/Legion Go等の携帯機、壊れない環境",
       sampleCmd: "ujust update && flatpak update",
@@ -698,17 +698,17 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 25,
       computeIndex: 98.2,
       gamingIndex: 72,
-      shareNote: "開発者 業務4.9% (個人2.3%の2倍超) / 金融・官公庁デファクト",
+      shareNote: "開発者 業務4.9% (個人2.3%の2倍超) / 金融・官公庁のデファクト",
       scores: { performance: 80, lightness: 80, stability: 100, freshness: 55, ease: 76, share: 90 },
-      tagline: "金融・通信・官公庁のミッションクリティカル基盤を支える商用エンタープライズLinuxの王者。10年保証と厳格な認証。",
+      tagline: "金融・通信・官公庁のミッションクリティカル基盤を支える商用エンタープライズLinuxの王者。10年保証と厳格な認証",
       pros: [
         "最大10年（延長で14年）のABI互換性とセキュリティバックポート保証",
         "24時間商用サポート・FIPS/CCセキュリティ認証・商用DB/ERP公式認定",
-        "個人開発者向け「Red Hat Developer Subscription」で16台まで無料利用可能"
+        "個人開発者向け「Red Hat Developer Subscription」で16台まで無料"
       ],
       cons: [
         "本番商用利用には有償サブスクリプション契約が必要",
-        "標準リポジトリのパッケージは安定重視で古く、デスクトップ最新用途には不向き"
+        "標準リポジトリのパッケージは安定重視で古く、デスクトップで最新を求める用途には不向き"
       ],
       bestFor: "大企業基幹サーバー、金融・医療インフラ、商用サポート必須の本番環境",
       sampleCmd: "sudo dnf install httpd && sudo systemctl enable --now httpd",
@@ -736,17 +736,17 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 105,
       computeIndex: 97.9,
       gamingIndex: 72,
-      shareNote: "W3Techs 0.2%（企業内/VPS基盤で高い存在感）",
+      shareNote: "W3Techs 0.2%（企業内/VPS基盤で存在感が高い）",
       scores: { performance: 79, lightness: 82, stability: 98, freshness: 54, ease: 78, share: 78 },
-      tagline: "元CentOS創始者が立ち上げたRHELバグ互換クローン。無料でエンタープライズ級の10年安定運用を実現。",
+      tagline: "元CentOS創始者が立ち上げたRHELバグ互換クローン。無料でエンタープライズ級の10年安定運用ができる",
       pros: [
-        "RHELと完全互換のバイナリ・ツールチェイン・SELinuxポリシーを無料で利用可能",
-        "非営利団体RESFによる中立運営で将来的な方針転換リスクを低減",
+        "RHELと完全互換のバイナリ・ツールチェイン・SELinuxポリシーを無料で利用できる",
+        "非営利団体RESFによる中立運営で、将来の方針転換リスクを低減",
         "HPC（スパコン）・VFX制作現場・国内VPSの定番移行先"
       ],
       cons: [
-        "デスクトップ向けアプリや最新言語ランタイムはEPEL追加やコンテナ併用が前提",
-        "RHELのソース公開方針変更以降、追従ビルド体制の維持が課題意識として残る"
+        "デスクトップ向けアプリや最新言語ランタイムは、EPEL追加やコンテナ併用が前提",
+        "RHELのソース公開方針変更以降、追従ビルド体制の維持が課題として残る"
       ],
       bestFor: "CentOSからの移行サーバー、VPS、HPCクラスタ、RHEL検証・学習環境",
       sampleCmd: "sudo dnf install epel-release && sudo dnf install nginx",
@@ -774,16 +774,16 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 102,
       computeIndex: 98.0,
       gamingIndex: 72,
-      shareNote: "W3Techs 0.3%（公開WebではRockyを上回るシェア）",
+      shareNote: "W3Techs 0.3%（公開WebではRockyを上回る）",
       scores: { performance: 80, lightness: 82, stability: 98, freshness: 56, ease: 79, share: 80 },
-      tagline: "CloudLinux発・非営利財団運営のRHEL ABI互換OS。迅速なセキュリティ修正と独自ハードウェア対応の柔軟さが強み。",
+      tagline: "CloudLinux発・非営利財団運営のRHEL ABI互換OS。迅速なセキュリティ修正と独自ハードウェア対応が強み",
       pros: [
-        "RHELのABI互換を維持しつつ、古いハードウェア用ドライバの再有効化など独自改善も実施",
-        "セキュリティパッチ公開が非常に速く、ホスティング事業者での採用実績が豊富",
-        "ELevateツールにより旧CentOS等からのインプレース移行が充実"
+        "RHELのABI互換を保ちつつ、古いハードウェア用ドライバの再有効化など独自改善も実施",
+        "セキュリティパッチの公開が非常に速く、ホスティング事業者での採用実績が豊富",
+        "ELevateツールにより、旧CentOS等からのインプレース移行が充実"
       ],
       cons: [
-        "Rocky Linuxと立ち位置が非常に近く、組織内の選定基準を明確にする必要あり",
+        "Rocky Linuxと立ち位置が近く、組織内の選定基準を明確にする必要がある",
         "最新デスクトップ用途には向かないサーバー特化設計"
       ],
       bestFor: "レンタルサーバー・Webホスティング、企業業務サーバー、CentOS移行",
@@ -814,15 +814,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 99,
       shareNote: "欧州エンジニア層・KDE愛好家に根強い支持",
       scores: { performance: 91, lightness: 76, stability: 90, freshness: 97, ease: 80, share: 68 },
-      tagline: "「ローリングなのに壊れにくい」を実現した名作。openQA自動テストとBtrfs+Snapperによる起動時ロールバックが最強の保険。",
+      tagline: "「ローリングなのに壊れにくい」を実現した名作。openQA自動テストとBtrfs+Snapperによる起動時ロールバックが保険になる",
       pros: [
-        "全更新がopenQA自動テストを通過してからスナップショット単位で配信される",
-        "万が一アップデートで不具合が出てもGRUB起動画面から数秒で更新前へ巻き戻せる",
-        "PhoronixベンチでもArchに迫る高水準の最新性能を発揮"
+        "全更新がopenQA自動テストを通過してから、スナップショット単位で配信される",
+        "更新で不具合が出ても、GRUB起動画面から数秒で更新前へ巻き戻せる",
+        "PhoronixベンチでもArchに迫る高水準の最新性能"
       ],
       cons: [
         "大規模リビルド時は数GBの更新が頻繁に降ってくる",
-        "日本語の解説記事数がUbuntu/Archに比べると少なめ"
+        "日本語の解説記事がUbuntu/Archより少ない"
       ],
       bestFor: "最新パッケージと高い安全性を両立したい開発者、KDE Plasmaを極めたい人",
       sampleCmd: "sudo zypper dup && sudo snapper list",
@@ -852,15 +852,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 86,
       shareNote: "SAP/欧州エンタープライズSLESと高い親和性",
       scores: { performance: 80, lightness: 78, stability: 96, freshness: 62, ease: 81, share: 62 },
-      tagline: "商用SUSE Linux Enterprise (SLES) とバイナリ基盤を共有する堅牢ディストリ。Btrfsスナップショットを安定版でも標準活用。",
+      tagline: "商用SUSE Linux Enterprise (SLES) とバイナリ基盤を共有する堅牢ディストリ。Btrfsスナップショットを安定版でも標準活用",
       pros: [
-        "エンタープライズ商用版SLESと同一コアのため極めて高い信頼性",
-        "Snapperによるシステムスナップショットと柔軟なシステム管理ツール群",
+        "商用版SLESと同一コアで、信頼性が高い",
+        "Snapperによるシステムスナップショットと、柔軟なシステム管理ツール群",
         "サーバーにも堅実な業務用デスクトップにも使えるバランスの良さ"
       ],
       cons: [
         "最新アプリはFlatpakやコンテナで補う必要がある",
-        "RHEL互換系・Ubuntu勢に比べ国内案件での指定例は限定的"
+        "RHEL互換系・Ubuntu勢に比べ、国内案件での指定例は限定的"
       ],
       bestFor: "SLES互換サーバー、安定重視のKDEデスクトップ、Btrfs運用を学びたい管理者",
       sampleCmd: "sudo zypper refresh && sudo zypper up",
@@ -890,15 +890,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 98,
       shareNote: "DistroWatch 4位 (1,356 hits/日) — COSMIC刷新で再注目",
       scores: { performance: 86, lightness: 74, stability: 86, freshness: 84, ease: 90, share: 74 },
-      tagline: "Linux PCメーカーSystem76が開発。Rustでゼロから書き直した高速タイル対応デスクトップ「COSMIC」とNVIDIA標準対応が武器。",
+      tagline: "Linux PCメーカーSystem76が開発。Rustでゼロから書き直した高速タイル対応デスクトップ「COSMIC」とNVIDIA標準対応が武器",
       pros: [
         "NVIDIAドライバ同梱ISOを提供し、GPU/AI/ゲーム環境がインストール直後から動作",
-        "新Rust製COSMICデスクトップは軽量・高応答かつ自動ウィンドウタイリング標準搭載",
-        "フルディスク暗号化とリカバリパーティションが標準で組み込まれる"
+        "新Rust製COSMICデスクトップは軽量・高応答で、自動ウィンドウタイリングを標準搭載",
+        "フルディスク暗号化とリカバリパーティションを標準で組み込み"
       ],
       cons: [
-        "新COSMIC DEは急速進化中のため一部サードパーティ拡張の成熟度は途上",
-        "Ubuntu本体に比べ日本語固有のトラブル事例記事はやや少ない"
+        "新COSMIC DEは急速に進化中で、一部サードパーティ拡張の成熟度は途上",
+        "Ubuntu本体に比べ、日本語固有のトラブル事例記事がやや少ない"
       ],
       bestFor: "NVIDIA GPU搭載ノート・デスクトップ、クリエイター、タイリング好きな開発者",
       sampleCmd: "sudo apt update && sudo apt install system76-power",
@@ -928,15 +928,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 94,
       shareNote: "DistroWatch 6位 (1,280 hits/日) — Windows 10終了組の受け皿",
       scores: { performance: 77, lightness: 72, stability: 90, freshness: 66, ease: 97, share: 74 },
-      tagline: "洗練されたデザインとWindows/macOS風レイアウト切替機能を備え、非エンジニアでも違和感なく使える美しい移行OS。",
+      tagline: "洗練されたデザインとWindows/macOS風レイアウト切替を備え、非エンジニアでも違和感なく使える移行向けOS",
       pros: [
         "UIの美しさと統一感が商用OS並みで、Windowsアプリ導入ガイド（Wine/Bottles）も親切",
-        "古いPC向けの超軽量「Lite版」も用意され幅広いハードで動作",
-        "Ubuntu LTS基盤のため安定性とソフト互換性が高い"
+        "古いPC向けの超軽量「Lite版」もあり、幅広いハードで動作",
+        "Ubuntu LTS基盤で、安定性とソフト互換性が高い"
       ],
       cons: [
         "macOS風など一部レイアウトや追加ソフトは有料のPro版に限定",
-        "ベースとなるUbuntu LTSの切替タイミングが本家より数ヶ月遅れる"
+        "基盤のUbuntu LTSへの切替が本家より数ヶ月遅れる"
       ],
       bestFor: "デザイン重視のWindows/Mac移行ユーザー、PC初心者、学校・オフィス端末",
       sampleCmd: "sudo apt install flatpak && flatpak update",
@@ -966,11 +966,11 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 100,
       shareNote: "DistroWatch 8位 (1,054 hits/日)",
       scores: { performance: 93, lightness: 86, stability: 78, freshness: 99, ease: 74, share: 70 },
-      tagline: "素のArch Linuxに最も近い体験をGUIインストーラで5分導入。親切なコミュニティと最小限の独自ツールが好評。",
+      tagline: "素のArch Linuxに最も近い体験をGUIインストーラで5分導入。親切なコミュニティと最小限の独自ツールが好評",
       pros: [
-        "Arch公式リポジトリをそのまま使うため遅延や独自パッチ起因の破損が少ない",
-        "AURヘルパー yay やドライバ設定が初期導入済みですぐ使える",
-        "フォーラムの雰囲気が極めて友好的で初心者Arch入門に最適"
+        "Arch公式リポジトリをそのまま使うため、遅延や独自パッチ起因の破損が少ない",
+        "AURヘルパー yay やドライバ設定が導入済みで、すぐ使える",
+        "フォーラムの雰囲気が友好的で、初心者のArch入門に最適"
       ],
       cons: [
         "GUIソフトストアを標準搭載せず、基本操作はターミナル前提",
@@ -1004,14 +1004,14 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 98,
       shareNote: "DistroWatch 10位 (980 hits/日)",
       scores: { performance: 88, lightness: 78, stability: 76, freshness: 90, ease: 85, share: 72 },
-      tagline: "Archの更新を独自テストで数週間寝かせてから配信する親しみやすいArch系老舗。GUI管理ツールPamacとカーネル切替が便利。",
+      tagline: "Archの更新を独自テストで数週間寝かせてから配信する老舗Arch系。GUI管理ツールPamacとカーネル切替が便利",
       pros: [
-        "GUIから複数バージョンのLinuxカーネルやGPUドライバを簡単に切り替え可能",
-        "Pamacアプリストアでpacman・AUR・Flatpakを視覚的に一括管理できる",
-        "Xfce/KDEの独自テーマが洗練されており初期状態の完成度が高い"
+        "GUIから複数バージョンのLinuxカーネルやGPUドライバを簡単に切り替えられる",
+        "Pamacアプリストアで、pacman・AUR・Flatpakを視覚的に一括管理できる",
+        "Xfce/KDEの独自テーマが洗練され、初期状態の完成度が高い"
       ],
       cons: [
-        "本家Archよりパッケージが数週間遅れるため、AURビルド時に依存関係ずれが起きることがある",
+        "本家Archよりパッケージが数週間遅れるため、AURビルド時に依存関係がずれることがある",
         "近年はCachyOSやEndeavourOSへ流れるユーザーも増加"
       ],
       bestFor: "GUI中心でArch系・最新カーネルを試したい中級者",
@@ -1042,17 +1042,17 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 91,
       shareNote: "DistroWatch 3位 (1,853 hits/日) — 長年の高人気",
       scores: { performance: 83, lightness: 92, stability: 95, freshness: 66, ease: 88, share: 76 },
-      tagline: "Debianの安定性と驚異的な軽快さを兼ね備えた実力派。USBライブ起動永続化や「MXツール」群が圧倒的に実用的。",
+      tagline: "Debianの安定性と軽快さを兼ね備えた実力派。USBライブ起動の永続化や「MXツール」群が実用的",
       pros: [
-        "標準でSysVinit＋Xfceを採用し、起動も動作も非常に軽く古いPCが蘇る",
-        "現在の環境をそのままISO化して別PCへ複製できるMX Snapshotが唯一無二",
+        "標準でSysVinit＋Xfceを採用し、起動も動作も軽く、古いPCが蘇る",
+        "現在の環境をそのままISO化して別PCへ複製できるMX Snapshotは唯一無二",
         "最新ハード向け「AHS (Advanced Hardware Support)」版も公式提供"
       ],
       cons: [
-        "標準パネル配置（左縦バー）や見た目はクラシカルで好みにより調整が必要",
-        "systemd前提の一部アプリを使う際は起動メニューでsystemd切替が必要"
+        "標準パネル配置（左縦バー）や見た目はクラシカルで、好みにより調整が必要",
+        "systemd前提の一部アプリを使う際は、起動メニューでsystemdへ切り替える必要がある"
       ],
-      bestFor: "旧型ノートPCの再生、USBブート携帯OS、軽快かつ堅実な普段使い",
+      bestFor: "旧型ノートPCの再生、USBブート携帯OS、軽快で堅実な普段使い",
       sampleCmd: "sudo apt update && sudo apt upgrade",
       tags: ["軽量実用", "Debian基盤", "SysVinit", "MXツール", "旧PC再生"]
     },
@@ -1080,14 +1080,14 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 89,
       shareNote: "デザイン重視クリエイター層に根強いファン",
       scores: { performance: 76, lightness: 70, stability: 88, freshness: 68, ease: 92, share: 56 },
-      tagline: "一貫したデザインガイドラインに基づき細部まで磨き上げられた、macOSライクな美学を持つデスクトップLinux。",
+      tagline: "一貫したデザインガイドラインで細部まで磨かれた、macOSライクな美学のデスクトップLinux",
       pros: [
-        "独自Pantheonデスクトップとネイティブアプリ群の視覚的統一感が圧倒的",
+        "独自Pantheonデスクトップとネイティブアプリ群の視覚的統一感が際立つ",
         "プライバシー重視の権限管理（Secure Session / Wayland）を強化",
-        "不要なプリインストールが少なくミニマルで集中しやすい作業環境"
+        "不要なプリインストールが少なく、ミニマルで集中しやすい"
       ],
       cons: [
-        "デザインの統一性を守るため、カスタマイズ自由度はKDE等に比べ意図的に控えめ",
+        "デザインの統一性を守るため、カスタマイズ自由度はKDE等より意図的に控えめ",
         "新バージョンのリリース間隔がやや長め"
       ],
       bestFor: "macOSからの移行者、美しいミニマルUIを求める執筆・デザイン作業",
@@ -1116,17 +1116,17 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 38,
       computeIndex: 100.5,
       gamingIndex: 95,
-      shareNote: "Nixpkgsは世界最大のパッケージ数（10万超）・DevOps層で急拡大",
+      shareNote: "Nixpkgsは世界最大のパッケージ数（10万超）、DevOps層で急拡大",
       scores: { performance: 87, lightness: 82, stability: 96, freshness: 96, ease: 38, share: 72 },
-      tagline: "OS全体の設定・パッケージ・サービスをすべてコード（configuration.nix / Flakes）で宣言。100%再現可能で絶対に壊れない革命的OS。",
+      tagline: "OS全体の設定・パッケージ・サービスをすべてコード（configuration.nix / Flakes）で宣言する。100%再現可能で壊れにくい革新的OS",
       pros: [
-        "設定ファイル1つをGit管理すれば、どのPC/サーバーにも寸分違わず同一環境を再現",
-        "全更新が原子的（Atomic）かつ世代管理され、起動メニューから瞬時に過去世代へ戻せる",
-        "パッケージリポジトリNixpkgsは世界最大級（10万以上）で新旧バージョン共存も可能"
+        "設定ファイル1つをGit管理すれば、どのPC/サーバーにも同一環境を再現できる",
+        "全更新が原子的（Atomic）で世代管理され、起動メニューから過去世代へ即座に戻せる",
+        "パッケージリポジトリNixpkgsは世界最大級（10万以上）で、新旧バージョンの共存も可能"
       ],
       cons: [
-        "独自のNix言語とFHS非準拠ディレクトリ構造の学習曲線が非常に急峻",
-        "一般的なLinux向けバイナリをそのまま実行するにはnix-ld等の対応が必要"
+        "独自のNix言語とFHS非準拠のディレクトリ構造の学習曲線が非常に急",
+        "一般的なLinux向けバイナリをそのまま実行するには、nix-ld等の対応が必要"
       ],
       bestFor: "インフラをコード管理したいSRE/開発者、複数PCの完全同期、再現性重視の研究",
       sampleCmd: "sudo nixos-rebuild switch --flake .#host",
@@ -1154,13 +1154,13 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 5.5,
       computeIndex: 99.0,
       gamingIndex: 40,
-      shareNote: "Dockerコンテナ界の絶対的定番（ベースイメージわずか約5.5 MiB）",
+      shareNote: "Dockerコンテナ界の定番（ベースイメージ約5.5 MiB）",
       scores: { performance: 88, lightness: 100, stability: 95, freshness: 82, ease: 64, share: 92 },
-      tagline: "コンテナイメージ約5.5MiB、アイドルRAM約45MB。musl libcとBusyBoxで極限の小ささ・起動速度・最小攻撃面を実現。",
+      tagline: "コンテナイメージ約5.5MiB、アイドルRAM約45MB。musl libcとBusyBoxで極小・高速起動・最小攻撃面を実現",
       pros: [
-        "ベースイメージがUbuntuの約1/14（5.5MiB）でCI/CDビルドとデプロイが爆速",
-        "PIE/スタック保護などセキュリティ強化が標準で、脆弱性（CVE）検出数が極めて少ない",
-        "APKパッケージマネージャは数ミリ秒〜数秒で依存解決・導入が完了する"
+        "ベースイメージがUbuntuの約1/14（5.5MiB）で、CI/CDのビルドとデプロイが速い",
+        "PIE/スタック保護などのセキュリティ強化が標準で、脆弱性（CVE）検出数が極めて少ない",
+        "APKパッケージマネージャは、依存解決・導入が数ミリ秒〜数秒で完了"
       ],
       cons: [
         "glibcではなくmusl libc採用のため、Pythonのmanylinuxホイールや商用バイナリで非互換が出る場合がある",
@@ -1192,13 +1192,13 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 34,
       computeIndex: 101.2,
       gamingIndex: 93,
-      shareNote: "非systemd派・UNIXミニマリストから熱狂的支持",
+      shareNote: "非systemd派・UNIXミニマリストから熱狂的に支持される",
       scores: { performance: 91, lightness: 96, stability: 90, freshness: 90, ease: 54, share: 54 },
-      tagline: "どの系統にも属さない完全独立系。systemdを使わず超高速なrunitとXBPSを採用し、驚くほど静かで速いローリング環境を提供。",
+      tagline: "どの系統にも属さない独立系。systemdを使わず、高速なrunitとXBPSで静かで速いローリング環境を提供",
       pros: [
-        "runitによる起動速度と低メモリ消費（Xfce構成でも約260MB）が圧巻",
+        "runitによる起動速度と低メモリ消費（Xfce構成でも約260MB）",
         "パッケージマネージャXBPSが高速で、Archより保守的な検証により安定性も高い",
-        "glibc版とmusl版の両方から選べる柔軟なアーキテクチャ"
+        "glibc版とmusl版を選べる柔軟なアーキテクチャ"
       ],
       cons: [
         "systemd前提のソフトや最新商用ツールの一部で手動設定が必要",
@@ -1232,17 +1232,17 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 96,
       shareNote: "ChromeOSの技術基盤（Portage採用）としても有名",
       scores: { performance: 97, lightness: 94, stability: 84, freshness: 95, ease: 28, share: 52 },
-      tagline: "自分のCPU専用フラグ（-march=native）とUSEフラグで全ソフトを最適化ビルドする究極のメタディストリビューション。",
+      tagline: "自分のCPU専用フラグ（-march=native）とUSEフラグで全ソフトを最適化ビルドする、究極のメタディストリビューション",
       pros: [
-        "不要な機能（Bluetoothや特定GUI等）をコンパイル段階で削ぎ落とし最小・最速化",
-        "近年は公式バイナリホスト（binpkg）も充実し、巨大パッケージのビルド待ちを大幅短縮",
-        "ChromeOSの開発基盤として採用された堅実なビルドシステムPortage"
+        "不要な機能（Bluetoothや特定GUI等）をコンパイル段階で削り、最小・最速化",
+        "近年は公式バイナリホスト（binpkg）も充実し、巨大パッケージのビルド待ちを大幅に短縮",
+        "ChromeOSの開発基盤に採用された堅実なビルドシステムPortage"
       ],
       cons: [
-        "導入・運用・コンパイルに多大な時間と深いLinux知識が必要",
-        "日常用途での費用対効果はCachyOS等の事前最適化バイナリ勢と要比較"
+        "導入・運用・コンパイルに多くの時間と深いLinux知識が必要",
+        "日常用途での費用対効果は、CachyOS等の事前最適化バイナリ勢と比較が必要"
       ],
-      bestFor: "CPU最適化を極めたい上級者、組み込み/カスタムOS開発、システム学習の極致",
+      bestFor: "CPU最適化を極めたい上級者、組み込み/カスタムOS開発、システム学習",
       sampleCmd: "sudo emerge --sync && sudo emerge -avuDN @world",
       tags: ["ソースビルド", "USEフラグ", "究極カスタム", "ChromeOS源流"]
     },
@@ -1270,14 +1270,14 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 82,
       shareNote: "1993年創設・歴史的価値と不動のUNIX設計",
       scores: { performance: 82, lightness: 86, stability: 96, freshness: 52, ease: 35, share: 42 },
-      tagline: "1993年から続く現役最古のLinux。上流ソフトに手を加えず、シェルスクリプトで全て見通せる純粋なUNIX体験を守る。",
+      tagline: "1993年から続く現役最古のLinux。上流ソフトに手を加えず、シェルスクリプトで全て見通せる純粋なUNIX体験を守る",
       pros: [
-        "BSDスタイルの起動スクリプトは人間が読んで完全に理解できるシンプルさ",
-        "システム構成が極めて安定しており、長年仕様が変わらない安心感",
-        "Slackwareを知ればLinux全体がわかると評される高い教育的価値"
+        "BSDスタイルの起動スクリプトは、人間が読んで完全に理解できるシンプルさ",
+        "システム構成が非常に安定し、長年仕様が変わらない",
+        "「Slackwareを知ればLinux全体がわかる」と評される教育的価値"
       ],
       cons: [
-        "標準パッケージ管理に依存関係の自動解決がなく、追加ソフト管理は手間がかかる",
+        "標準パッケージ管理に依存関係の自動解決がなく、追加ソフトの管理に手間がかかる",
         "安定版リリースの間隔が数年単位と非常に長い"
       ],
       bestFor: "古典UNIX哲学の愛好家、OSの仕組みを透明に把握したいベテラン",
@@ -1308,15 +1308,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 75,
       shareNote: "セキュリティ診断・CTF・ホワイトハッカーの国際標準",
       scores: { performance: 81, lightness: 80, stability: 80, freshness: 90, ease: 70, share: 82 },
-      tagline: "600以上のペネトレーションテスト・フォレンジック・脆弱性診断ツールを標準収録したサイバーセキュリティ専門ディストリ。",
+      tagline: "600以上のペネトレーションテスト・フォレンジック・脆弱性診断ツールを標準収録したサイバーセキュリティ専門ディストリ",
       pros: [
-        "Nmap / Wireshark / Metasploit / Burp Suite等をインストール直後から即実行可能",
-        "Wi-Fiパケットインジェクション対応パッチ済みカーネルやARM/WSL2/VM公式イメージ完備",
+        "Nmap / Wireshark / Metasploit / Burp Suite等をインストール直後から実行できる",
+        "Wi-Fiパケットインジェクション対応パッチ済みカーネルやARM/WSL2/VM公式イメージを完備",
         "Windows風偽装モード（Undercover Mode）やライブUSB運用機能が充実"
       ],
       cons: [
-        "日常のデスクトップや本番サーバー用途として設計されていない（VM/ライブ起動推奨）",
-        "許可のない他者システムへの診断ツール実行は法令違反となるため倫理・権限管理が必須"
+        "日常のデスクトップや本番サーバー用途は想定外（VM/ライブ起動を推奨）",
+        "許可のない他者システムへの診断ツール実行は法令違反となるため、倫理・権限管理が必須"
       ],
       bestFor: "情報セキュリティ技術者、ペネトレーションテスト、CTF競技、防御検証ラボ",
       sampleCmd: "sudo apt update && sudo apt install kali-tools-top10",
@@ -1346,11 +1346,11 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 30,
       shareNote: "世界中のジャーナリスト・人権擁護・プライバシー保護の標準ツール",
       scores: { performance: 64, lightness: 72, stability: 92, freshness: 78, ease: 80, share: 62 },
-      tagline: "USBメモリから起動し、全通信をTorネットワークへ強制経路化。シャットダウン時にRAM上の全作業痕跡を消去する匿名特化OS。",
+      tagline: "USBメモリから起動し、全通信をTorネットワークへ強制経路化。シャットダウン時にRAM上の作業痕跡を消去する匿名特化OS",
       pros: [
         "PC内蔵ストレージに一切書き込まず、電源断でメモリ上のデータを完全消去",
         "Tor Browser・KeePassXC・OnionShare・メタデータ除去ツールを標準搭載",
-        "MACアドレス偽装や非Tor通信ブロックにより高度なプライバシー保護を実現"
+        "MACアドレス偽装や非Tor通信のブロックで、高度なプライバシー保護を実現"
       ],
       cons: [
         "Tor経由の通信遅延と毎回初期化される特性上、通常の日常作業や開発には不向き",
@@ -1384,15 +1384,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 55,
       shareNote: "メモリ512MB〜1GBの骨董品PCを動かす定番レスキューOS",
       scores: { performance: 78, lightness: 99, stability: 86, freshness: 62, ease: 76, share: 58 },
-      tagline: "OS全体を数百MBのRAM上に丸ごと読み込んで爆速動作。15年以上前の旧型PCやデータ救出用USBで真価を発揮する。",
+      tagline: "OS全体を数百MBのRAM上に読み込んで高速動作。15年以上前の旧型PCやデータ救出用USBで真価を発揮する",
       pros: [
-        "OS全体がRAM上で動作するためHDD搭載の古いPCでもクリック応答が極めて高速",
+        "OS全体がRAM上で動くため、HDD搭載の古いPCでもクリック応答が極めて速い",
         "ISO容量が400〜600MB程度と極小で、USB起動後にUSBを抜いても動き続ける",
-        "メモリ1GB〜2GBクラスのレガシーハードウェアを実用レベルで再利用可能"
+        "メモリ1GB〜2GBクラスのレガシーハードウェアを実用レベルで再利用できる"
       ],
       cons: [
-        "既定がroot運用設計のため、現代的なマルチユーザー環境やセキュリティ重視用途とは方針が異なる",
-        "最新ブラウザのWebサイト表示自体はWeb側のメモリ消費がボトルネックになる"
+        "既定がroot運用の設計で、現代的なマルチユーザー環境やセキュリティ重視用途とは方針が異なる",
+        "最新ブラウザのWebサイト表示は、Web側のメモリ消費がボトルネックになる"
       ],
       bestFor: "10〜15年前の古いPC再生、故障PCからのデータ救出用ライブUSB",
       sampleCmd: "apt update && apt install htop",
@@ -1422,15 +1422,15 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 62,
       shareNote: "累計6,000万台超のRaspberry Piの公式標準OS",
       scores: { performance: 80, lightness: 94, stability: 96, freshness: 70, ease: 94, share: 88 },
-      tagline: "Raspberry Piのハードウェア性能を100%引き出すDebianベース公式OS。軽量WaylandコンポジタlabwcとGPIO連携が秀逸。",
+      tagline: "Raspberry Piの性能を100%引き出すDebianベースの公式OS。軽量WaylandコンポジタlabwcとGPIO連携が秀逸",
       pros: [
         "VideoCore GPU・カメラ・GPIO・PCIe NVMeなどPi固有ハードが完全動作",
-        "公式ImagerツールでWi-Fi・SSH設定済みのmicroSDを数分で作成可能",
-        "Wayland（labwc）移行によりPi 4/5での描画軽快さと省メモリを両立"
+        "公式ImagerツールでWi-Fi・SSH設定済みのmicroSDを数分で作成できる",
+        "Wayland（labwc）移行により、Pi 4/5で描画の軽快さと省メモリを両立"
       ],
       cons: [
-        "基本的にRaspberry Pi (ARM) 専用であり、通常PC向けのx86版は補助的位置づけ",
-        "SDカード運用時は書き込み寿命対策（ログ抑制やSSD起動）が推奨される"
+        "基本的にRaspberry Pi (ARM) 専用で、通常PC向けのx86版は補助的な位置づけ",
+        "SDカード運用時は書き込み寿命対策（ログ抑制やSSD起動）を推奨"
       ],
       bestFor: "IoT工作、省電力自宅サーバー（Home Assistant / Pi-hole）、プログラミング教育",
       sampleCmd: "sudo apt update && sudo apt full-upgrade && sudo raspi-config",
@@ -1458,17 +1458,17 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 54,
       computeIndex: 100.4,
       gamingIndex: 30,
-      shareNote: "AWS EC2/ECS/Lambdaの裏側を支える主力（公開Web統計に出にくい）",
+      shareNote: "AWS EC2/ECS/Lambdaの裏側を支える主力（公開Web統計には出にくい）",
       scores: { performance: 89, lightness: 92, stability: 96, freshness: 78, ease: 82, share: 84 },
-      tagline: "AWS EC2・Graviton（ARM64）向けに徹底最適化されたFedora/RHEL系クラウドOS。起動速度とセキュリティ既定値が抜群。",
+      tagline: "AWS EC2・Graviton（ARM64）向けに最適化されたFedora/RHEL系クラウドOS。起動速度とセキュリティ既定値が優秀",
       pros: [
-        "AWS Nitro / Graviton CPUに最適化されEC2起動・ネットワーク性能が非常に高い",
-        "リポジトリバージョンを固定できる決定論的アップデートにより本番構成ズレを防止",
+        "AWS Nitro / Graviton CPUに最適化され、EC2の起動・ネットワーク性能が高い",
+        "リポジトリバージョンを固定できる決定論的アップデートで、本番構成のズレを防止",
         "SELinux初期有効・5年長期サポート・AWS公式サポート統合が追加料金なし"
       ],
       cons: [
         "AWS外のオンプレミスやデスクトップ用途には不向き（EPEL非公式）",
-        "RHEL完全クローンではなくFedora由来の独自パッケージ構成"
+        "RHEL完全クローンではなく、Fedora由来の独自パッケージ構成"
       ],
       bestFor: "AWS EC2 / ECS / EKSワーカーノード、Graviton ARM64クラウド本番環境",
       sampleCmd: "sudo dnf update --releasever=latest && sudo dnf install nginx",
@@ -1498,17 +1498,17 @@ window.LINUX_ATLAS_DATA = {
       gamingIndex: 97,
       shareNote: "Bazzite等の派生を生んだイミュータブルLinuxの設計標準",
       scores: { performance: 84, lightness: 66, stability: 97, freshness: 93, ease: 78, share: 64 },
-      tagline: "OS本体を読み取り専用イメージとして保護し、アプリはFlatpak、開発環境はToolbxコンテナへ完全分離する未来型デスクトップ。",
+      tagline: "OS本体を読み取り専用イメージで保護し、アプリはFlatpak、開発環境はToolbxコンテナへ分離する未来型デスクトップ",
       pros: [
-        "OS本体が書き換わらないため、設定崩れや更新途中の電源断でも絶対に壊れない",
-        "異常時は再起動して旧イメージを選ぶだけで1秒ロールバック完了",
-        "プロジェクトごとに異なる開発環境をコンテナ隔離する現代ワークフローと相性抜群"
+        "OS本体が書き換わらないため、設定崩れや更新途中の電源断でも壊れない",
+        "異常時は再起動して旧イメージを選ぶだけで、1秒でロールバック完了",
+        "プロジェクトごとの開発環境をコンテナで隔離する現代的なワークフローと相性が良い"
       ],
       cons: [
-        "システム層へドライバやVPN等をレイヤー追加すると再起動が必要になる",
-        "従来のLinuxパッケージ管理に慣れた人ほど最初は概念の切り替えが必要"
+        "システム層へドライバやVPN等をレイヤー追加すると再起動が必要",
+        "従来のLinuxパッケージ管理に慣れた人ほど、最初は概念の切り替えが必要"
       ],
-      bestFor: "絶対に壊したくない業務用ワークステーション、コンテナ中心の開発者",
+      bestFor: "壊したくない業務用ワークステーション、コンテナ中心の開発者",
       sampleCmd: "rpm-ostree upgrade && toolbox enter",
       tags: ["イミュータブル", "OSTree", "Toolbx", "ロールバック", "次世代"]
     },
@@ -1534,17 +1534,17 @@ window.LINUX_ATLAS_DATA = {
       containerMb: 80,
       computeIndex: 101.5,
       gamingIndex: 0,
-      shareNote: "クラウドネイティブ・ベアメタルKubernetes基盤で急速普及",
+      shareNote: "クラウドネイティブ・ベアメタルKubernetes基盤で急速に普及",
       scores: { performance: 93, lightness: 98, stability: 98, freshness: 92, ease: 58, share: 60 },
-      tagline: "SSHもシェルもパッケージ管理も全て削除し、mTLS保護されたgRPC APIだけで管理するKubernetes専用の極限イミュータブルOS。",
+      tagline: "SSHもシェルもパッケージ管理も削除し、mTLS保護されたgRPC APIだけで管理するKubernetes専用の極限イミュータブルOS",
       pros: [
         "シェル・SSHが存在しないため、侵入後の横展開や設定ドリフトが構造的に不可能",
-        "約12の静的バイナリと最新Linuxカーネルだけで構成され起動・リソース効率が圧巻",
-        "全ノード構成を宣言的YAML＋API（talosctl）で自動構築・無停止アップグレード"
+        "約12の静的バイナリと最新Linuxカーネルだけで構成され、起動・リソース効率が高い",
+        "全ノード構成を宣言的YAML＋API（talosctl）で自動構築でき、無停止でアップグレード可能"
       ],
       cons: [
-        "Kubernetesクラスタ以外の汎用サーバーやデスクトップには一切使えない",
-        "障害調査もSSHログインではなくtalosctl API経由で行う専用運用が必要"
+        "Kubernetesクラスタ以外の汎用サーバーやデスクトップには使えない",
+        "障害調査はSSHログインではなくtalosctl API経由で行う専用運用が必要"
       ],
       bestFor: "本番Kubernetesクラスタ（ベアメタル/エッジ/マルチクラウド）、ゼロトラスト基盤",
       sampleCmd: "talosctl apply-config --nodes 10.0.0.10 --file controlplane.yaml",
@@ -1576,7 +1576,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Rocky / AlmaLinux (LTS系)", value: 97.9, color: "#2874c5", note: "安定版カーネル・旧GCCのため微減" },
           { label: "Windows 11 Pro（比較参考）", value: 94.5, color: "#8c96a4", note: "同一ハードでのCPU/コンパイル系参考値" }
         ],
-        commentary: "CachyOSはx86-64-v3/v4命令セット再ビルドとLTO最適化により、Ubuntu/Fedora比で平均3〜5%リードします。ただし同じLinuxカーネル上で動くため、標準的なWeb閲覧やオフィス作業では人間の体感差は小さく、差が顕著になるのはコードコンパイル・動画エンコード・大量圧縮・ゲームフレーム安定性です。"
+        commentary: "CachyOSはx86-64-v3/v4命令セット再ビルドとLTO最適化で、Ubuntu/Fedora比で平均3〜5%リードする。同じLinuxカーネル上で動くため、標準的なWeb閲覧やオフィス作業では体感差は小さく、差が出るのはコードコンパイル・動画エンコード・大量圧縮・ゲームのフレーム安定性。"
       },
       ram: {
         title: "起動直後のアイドル時メモリ消費量（MB / 低いほど省メモリ）",
@@ -1599,7 +1599,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Fedora Workstation (GNOME 50)", value: 1050, color: "#1c5ba3", note: "推奨8GB RAM" },
           { label: "Ubuntu Desktop (GNOME)", value: 1180, color: "#c95119", note: "常駐機能・Snapデーモン込み" }
         ],
-        commentary: "メモリ消費を決める最大の要因は「ディストリ名」よりも「デスクトップ環境（DE）とInitシステム」です。たとえば同じUbuntuでもGNOME（約1.2GB）からLubuntuのLXQt（約250MB）やXubuntuのXfce（約320MB）へ変えるだけで、消費RAMは1/4まで下がります。"
+        commentary: "メモリ消費を決める最大の要因は「ディストリ名」より「デスクトップ環境（DE）とInitシステム」。同じUbuntuでもGNOME（約1.2GB）からLubuntuのLXQt（約250MB）やXubuntuのXfce（約320MB）に変えるだけで、消費RAMは1/4まで下がる。"
       },
       boot: {
         title: "コールド起動時間（電源ON〜ログイン画面・NVMe SSD目安）",
@@ -1621,7 +1621,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Linux Mint 22", value: 12.4, color: "#457b24", note: "安定した標準起動" },
           { label: "Ubuntu Desktop 26.04", value: 14.2, color: "#c95119", note: "Snapマウント処理がやや影響" }
         ],
-        commentary: "起動速度は常駐サービス数、initramfs圧縮方式（zstd vs gzip）、Snapループバックマウントの有無で決まります。Ubuntuの起動がやや長めになりやすい主因は多数のSnapパッケージマウントとネットワーク待機サービスです。"
+        commentary: "起動速度は、常駐サービス数、initramfs圧縮方式（zstd vs gzip）、Snapループバックマウントの有無で決まる。Ubuntuの起動が長めになりやすい主因は、多数のSnapパッケージマウントとネットワーク待機サービス。"
       },
       gaming: {
         title: "ゲーミング性能 ＆ フレーム安定性指数（Proton / Vulkan / 1% Low）",
@@ -1642,7 +1642,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Linux Mint 22.x", value: 96, color: "#528c32", note: "旧カーネル時は最新GPUで不利" },
           { label: "Debian 13 (Trixie)", value: 94, color: "#b62d47", note: "Mesa更新ペースが緩やか" }
         ],
-        commentary: "Linuxゲームの快適さは平均FPS以上に「1% Low（カクつきにくさ）」と「最新Mesa/Vulkanドライバ」で決まります。最新GPU（RX 9000 / RTX 50系など）では、カーネルとMesaが即座に更新されるCachyOS・Arch・Bazzite・Fedoraが安定LTS系に対して明確な優位を持ちます。"
+        commentary: "Linuxゲームの快適さは、平均FPSより「1% Low（カクつきにくさ）」と「最新Mesa/Vulkanドライバ」で決まる。最新GPU（RX 9000 / RTX 50系など）では、カーネルとMesaが即座に更新されるCachyOS・Arch・Bazzite・Fedoraが、安定LTS系に対して明確に優位。"
       },
       container: {
         title: "コンテナベースイメージ容量比較（MiB / 小さいほど高速・安全）",
@@ -1664,7 +1664,7 @@ window.LINUX_ATLAS_DATA = {
           { label: "Debian 13 Full", value: 124.0, color: "#8f2438", note: "フルツール群同梱" },
           { label: "Fedora Base", value: 185.0, color: "#3d7bd1", note: "DNFフル機能同梱" }
         ],
-        commentary: "クラウドネイティブ本番環境では、シェルすら持たないDistroless（2.2MiB）やAlpine（5.5MiB）が攻撃面を極小化します。Python/Node/C++などglibc依存バイナリを安全に動かしたい場合は「Debian Slim（74MiB）」または「Wolfi / Ubuntu Chiseled」が2026年の王道選択です。"
+        commentary: "クラウドネイティブ本番環境では、シェルすら持たないDistroless（2.2MiB）やAlpine（5.5MiB）が攻撃面を最小化する。Python/Node/C++などglibc依存バイナリを安全に動かすなら、「Debian Slim（74MiB）」または「Wolfi / Ubuntu Chiseled」が2026年の定番。"
       },
       de: {
         title: "デスクトップ環境（DE）別 アイドルRAM消費量 比較",
@@ -1683,34 +1683,34 @@ window.LINUX_ATLAS_DATA = {
           { label: "Cinnamon（Linux Mint標準）", value: 650, color: "#528c32", note: "最もWindowsに近い操作感" },
           { label: "GNOME 50（Ubuntu / Fedora標準）", value: 1120, color: "#c95119", note: "洗練ワークフロー・推奨8GB" }
         ],
-        commentary: "「どのLinuxが一番速いか？」を考える際、実はディストリ選び以上に効くのがデスクトップ環境（DE）の選択です。現代のKDE Plasma 6は高機能ながら約480MBと驚くほど省メモリに進化しており、旧型PCならXfce/LXQt（200〜250MB）を選べば劇的に軽快になります。"
+        commentary: "「どのLinuxが一番速いか」は、ディストリ選び以上にデスクトップ環境（DE）の選択が効く。現代のKDE Plasma 6は高機能ながら約480MBと省メモリに進化し、旧型PCならXfce/LXQt（200〜250MB）で劇的に軽快になる。"
       }
     },
     factors: [
       {
         num: "01",
         title: "CPU命令最適化（x86-64-v3 / v4・LTO）",
-        desc: "汎用ディストリは20年前のCPUでも動くx86-64-v1でコンパイルされます。CachyOS等はAVX2対応のv3/v4命令とリンク時最適化（LTO）を使うことで、暗号化・圧縮・動画処理で3〜10%の純粋な速度差を生みます。"
+        desc: "汎用ディストリは20年前のCPUでも動くx86-64-v1でコンパイルされる。CachyOS等はAVX2対応のv3/v4命令とリンク時最適化（LTO）で、暗号化・圧縮・動画処理に3〜10%の速度差を生む。"
       },
       {
         num: "02",
         title: "CPUスケジューラ（EEVDF / BORE / scx）",
-        desc: "標準カーネルのEEVDFはスループット重視で優秀ですが、CachyOS等が採用するBOREやBPFベースのsched_ext（scx_lavd等）はバースト処理を優先し、バックグラウンド負荷下でのUI応答やゲーム1% Low FPSを改善します。"
+        desc: "標準カーネルのEEVDFはスループット重視で優秀だが、CachyOS等が採用するBOREやBPFベースのsched_ext（scx_lavd等）はバースト処理を優先し、バックグラウンド負荷下でのUI応答やゲーム1% Low FPSを改善する。"
       },
       {
         num: "03",
         title: "ファイルシステム（ext4 vs Btrfs vs XFS）",
-        desc: "Fedora/openSUSE標準のBtrfsはスナップショットや透過圧縮が強力ですが、Copy-on-Write処理によりDB書き込みや一部ベンチでext4/XFSよりオーバーヘッドが出ます。I/O重視サーバーはXFS/ext4が鉄板です。"
+        desc: "Fedora/openSUSE標準のBtrfsはスナップショットや透過圧縮が強力だが、Copy-on-Write処理により、DB書き込みや一部ベンチでext4/XFSよりオーバーヘッドが出る。I/O重視のサーバーはXFS/ext4が定番。"
       },
       {
         num: "04",
         title: "Cライブラリ ＆ Init（glibc / musl）",
-        desc: "Alpineのmusl libcとOpenRCは起動・メモリ・イメージ容量で圧倒的ですが、動的メモリ確保の多いマルチスレッドアプリではglibcの方が高スループットになるケースもあり、用途別の見極めが重要です。"
+        desc: "Alpineのmusl libcとOpenRCは起動・メモリ・イメージ容量で圧倒的だが、動的メモリ確保の多いマルチスレッドアプリではglibcの方が高スループットになる場合もあり、用途別の見極めが重要。"
       },
       {
         num: "05",
         title: "カーネル ＆ Mesa/Vulkan鮮度",
-        desc: "AMD/Intel GPU性能や最新Ryzen/Core Ultraの電力制御・NPU対応はLinuxカーネルとMesaのバージョンに直結します。最新PCほど固定LTSよりローリング系・Fedora系が性能を発揮しやすくなります。"
+        desc: "AMD/Intel GPU性能や最新Ryzen/Core Ultraの電力制御・NPU対応は、LinuxカーネルとMesaのバージョンに直結する。最新PCほど、固定LTSよりローリング系・Fedora系が性能を発揮しやすい。"
       }
     ]
   },
@@ -1836,14 +1836,14 @@ window.LINUX_ATLAS_DATA = {
       q: "2026年のW3Techs統計で、Webサーバーとして動くLinuxのうち、特定可能なディストリビューション第1位はどれ？",
       options: ["Red Hat Enterprise Linux", "Ubuntu", "Arch Linux", "Alpine Linux"],
       ans: 1,
-      explain: "特定可能なLinux WebサーバーではUbuntuが約15.2%で首位、2位がDebian（約5〜6%）です。なお76.6%はコンテナやヘッダ非表示によりディストリ不明と集計されます。"
+      explain: "特定可能なLinux WebサーバーではUbuntuが約15.2%で首位、2位がDebian（約5〜6%）。76.6%はコンテナやヘッダ非表示によりディストリ不明と集計される。"
     },
     {
       cat: "share",
       q: "2026年のSteamハードウェア調査（Linuxユーザー内）で、シェア上位3位（合計約45.7%）を占める系統は？",
       options: ["Debian / Ubuntu系", "Red Hat / Fedora系", "Arch系（SteamOS / CachyOS / Arch）", "SUSE系"],
       ans: 2,
-      explain: "1位SteamOS Holo (22.83%)、2位CachyOS (14.03%)、3位Arch Linux (8.86%)と、上位3つがすべてArch系です。最新GPUドライバ・カーネルの強みがゲーマーに刺さっています。"
+      explain: "1位SteamOS Holo (22.83%)、2位CachyOS (14.03%)、3位Arch Linux (8.86%)と、上位3つがすべてArch系。最新GPUドライバ・カーネルの強みがゲーマーに支持されている。"
     },
     {
       cat: "share",
@@ -1855,7 +1855,7 @@ window.LINUX_ATLAS_DATA = {
         "Linuxカーネル開発者による品質採点スコアである"
       ],
       ans: 2,
-      explain: "DistroWatch順位は『調べる人が多い話題のOS』を映す指標であり、実稼働シェアではありません。定番のUbuntuは9位前後ですが実サーバー・開発者シェアでは1位です。"
+      explain: "DistroWatch順位は「調べる人が多い話題のOS」を示す指標で、実稼働シェアではない。定番のUbuntuは9位前後だが、実サーバー・開発者シェアでは1位。"
     },
     {
       cat: "perf",
@@ -1867,7 +1867,7 @@ window.LINUX_ATLAS_DATA = {
         "すべてのアプリをRAMディスク上でしか動かさないから"
       ],
       ans: 1,
-      explain: "汎用ディストリが古いCPU互換のためx86-64-v1を使うのに対し、CachyOSは近代CPUのAVX2/AVX-512命令（v3/v4）やLTOでパッケージを再ビルドし、低遅延スケジューラを組み合わせています。"
+      explain: "汎用ディストリが古いCPU互換のためx86-64-v1を使うのに対し、CachyOSは近代CPUのAVX2/AVX-512命令（v3/v4）やLTOでパッケージを再ビルドし、低遅延スケジューラを組み合わせている。"
     },
     {
       cat: "perf",
@@ -1879,7 +1879,7 @@ window.LINUX_ATLAS_DATA = {
         "ホスト名の文字数"
       ],
       ans: 2,
-      explain: "GNOMEは約1.1〜1.2GB、KDE Plasma 6は約450〜550MB、Xfce/LXQtは200〜260MBと、同じベースOSでもデスクトップ環境の違いだけでメモリ消費が数倍変わります。"
+      explain: "GNOMEは約1.1〜1.2GB、KDE Plasma 6は約450〜550MB、Xfce/LXQtは200〜260MB。同じベースOSでも、デスクトップ環境の違いだけでメモリ消費が数倍変わる。"
     },
     {
       cat: "perf",
@@ -1891,14 +1891,14 @@ window.LINUX_ATLAS_DATA = {
         "ファイルシステムを持たないから"
       ],
       ans: 0,
-      explain: "コンテナはホストのLinuxカーネルを共有するため、ユーザーランドの大きさが容量を決めます。Alpineはglibc+GNU Coreutilsの代わりに極小のmusl+BusyBoxを採用しています。"
+      explain: "コンテナはホストのLinuxカーネルを共有するため、ユーザーランドの大きさが容量を決める。Alpineはglibc+GNU Coreutilsの代わりに、極小のmusl+BusyBoxを採用している。"
     },
     {
       cat: "basics",
       q: "Ubuntu、Linux Mint、Kali Linux、Raspberry Pi OSに共通する「源流（親系統）」はどれ？",
       options: ["Slackware系", "Red Hat系", "Debian系", "Arch系"],
       ans: 2,
-      explain: "これらはいずれも1993年誕生のDebianを源流とし、APTと.debパッケージ形式を共有しています。"
+      explain: "いずれも1993年誕生のDebianを源流とし、APTと.debパッケージ形式を共有する。"
     },
     {
       cat: "basics",
@@ -1910,7 +1910,7 @@ window.LINUX_ATLAS_DATA = {
         "USBメモリからのみ起動できる方式"
       ],
       ans: 1,
-      explain: "Arch Linux、CachyOS、openSUSE Tumbleweedなどが代表例。大規模なバージョン移行作業が不要な反面、日々の更新で最新変更へ追従します。"
+      explain: "Arch Linux、CachyOS、openSUSE Tumbleweedなどが代表例。大規模なバージョン移行作業が不要な反面、日々の更新で最新の変更に追従する必要がある。"
     },
     {
       cat: "basics",
@@ -1922,7 +1922,7 @@ window.LINUX_ATLAS_DATA = {
         "インターネット接続なしで全パッケージが手に入る"
       ],
       ans: 1,
-      explain: "OS本体をイメージ単位で不変に保つことで、設定破損やアップデート失敗に極めて強くなり、問題が起きても前バージョンへ安全に巻き戻せます。"
+      explain: "OS本体をイメージ単位で不変に保つため、設定破損やアップデート失敗に強く、問題が起きても前バージョンへ安全に巻き戻せる。"
     },
     {
       cat: "ops",
@@ -1934,7 +1934,7 @@ window.LINUX_ATLAS_DATA = {
         "sudo pacman --install-all"
       ],
       ans: 0,
-      explain: "-S（同期）、y（データベース更新）、u（システム全体のアップグレード）を組み合わせた sudo pacman -Syu が標準です。部分更新（-Syのみ後のインストール）は破損原因になるため避けます。"
+      explain: "-S（同期）、y（データベース更新）、u（システム全体のアップグレード）を組み合わせた sudo pacman -Syu が標準。部分更新（-Syのみ後のインストール）は破損原因になるため避ける。"
     },
     {
       cat: "ops",
@@ -1946,28 +1946,28 @@ window.LINUX_ATLAS_DATA = {
         "Gentoo と Slackware"
       ],
       ans: 1,
-      explain: "元CentOS創始者主導のRocky Linuxと、CloudLinux発の非営利財団が運営するAlmaLinuxが、RHEL互換エンタープライズLinuxの2大後継として広く採用されています。"
+      explain: "元CentOS創始者主導のRocky Linuxと、CloudLinux発の非営利財団が運営するAlmaLinuxが、RHEL互換エンタープライズLinuxの2大後継として広く採用されている。"
     },
     {
       cat: "ops",
       q: "OSの全構成・パッケージ・サービスを宣言的コード（Flakes等）で記述し、完全な再現性と世代ロールバックを実現するOSは？",
       options: ["NixOS", "MX Linux", "elementary OS", "Kali Linux"],
       ans: 0,
-      explain: "NixOSは純粋関数型パッケージマネージャNixを基盤とし、設定ファイル1つから複数マシンに全く同じOS環境を再現できます。"
+      explain: "NixOSは純粋関数型パッケージマネージャNixを基盤とし、設定ファイル1つから複数マシンに同じOS環境を再現できる。"
     },
     {
       cat: "ops",
       q: "Kubernetes専用に設計され、SSHもシェルもパッケージマネージャも完全に排除しAPIのみで管理するOSは？",
       options: ["Ubuntu Server", "Talos Linux", "Linux Mint", "openSUSE Leap"],
       ans: 1,
-      explain: "Talos Linuxは攻撃面と設定ドリフトを極限まで減らすため、SSHログイン自体を廃止し、mTLS保護されたgRPC API（talosctl）だけで宣言的に運用します。"
+      explain: "Talos Linuxは攻撃面と設定ドリフトを極限まで減らすため、SSHログインを廃止し、mTLS保護されたgRPC API（talosctl）だけで宣言的に運用する。"
     },
     {
       cat: "share",
       q: "Stack Overflow開発者調査で、「個人利用より業務利用の比率が2倍以上高い」という特徴的な傾向を示すディストリは？",
       options: ["Arch Linux", "Red Hat Enterprise Linux (RHEL)", "Linux Mint", "SteamOS"],
       ans: 1,
-      explain: "Archは個人利用8.0% vs 業務4.3%と個人寄りですが、RHELは個人2.3% vs 業務4.9%と唯一業務比率が大きく上回り、大企業インフラでの存在感を表しています。"
+      explain: "Archは個人利用8.0% vs 業務4.3%と個人寄りだが、RHELは個人2.3% vs 業務4.9%で唯一、業務比率が大きく上回り、大企業インフラでの存在感を示す。"
     },
     {
       cat: "perf",
@@ -1979,7 +1979,7 @@ window.LINUX_ATLAS_DATA = {
         "TorネットワークとRAMディスク実行"
       ],
       ans: 1,
-      explain: "配信前にopenQAでGUI起動や主要操作を自動検証し、さらに導入後もBtrfsスナップショット（Snapper）でGRUB画面から即座に更新前へ戻せる二重の安全策を備えています。"
+      explain: "配信前にopenQAでGUI起動や主要操作を自動検証し、導入後もBtrfsスナップショット（Snapper）でGRUB画面から更新前へ即座に戻せる、二重の安全策を備える。"
     }
   ],
 
@@ -1987,37 +1987,37 @@ window.LINUX_ATLAS_DATA = {
      08. Linux核心用語辞典（32用語）
      ------------------------------------------------------------------------ */
   glossary: [
-    { term: "Linuxカーネル", cat: "コア", def: "CPU・メモリ・デバイスドライバ・ファイルシステムを直接制御するOSの中核。すべてのディストリビューションが共有する。" },
-    { term: "ディストリビューション", cat: "基礎", def: "Linuxカーネルに、パッケージ管理・init・デスクトップ環境・設定哲学を組み合わせて配布する完成形OSの総称。" },
-    { term: "LTS (Long Term Support)", cat: "リリース", def: "5年〜10年など長期間にわたりセキュリティ修正が保証される安定版リリース。本番サーバーや業務PCの基準。" },
-    { term: "ローリングリリース", cat: "リリース", def: "大きなバージョン番号の切替を行わず、最新カーネルやアプリを継続的に配信し続ける更新モデル（Arch / CachyOS / Tumbleweed等）。" },
-    { term: "イミュータブルOS", cat: "次世代", def: "ルートファイルシステムを読み取り専用イメージで保護し、原子的更新と確実なロールバックを実現する設計（Silverblue / Bazzite / SteamOS / Talos）。" },
-    { term: "デスクトップ環境 (DE)", cat: "UI", def: "ウィンドウマネージャ・パネル・設定アプリ等を統合したGUI環境。GNOME、KDE Plasma、Cinnamon、Xfce、COSMICなど。" },
-    { term: "Wayland", cat: "描画", def: "旧来のX11を置き換える次世代ディスプレイプロトコル。セキュリティ隔離・HDR・高リフレッシュレート・マルチモニタ倍率に強い。" },
-    { term: "PipeWire", cat: "音声・映像", def: "PulseAudioとJACKを統合した後継マルチメディア基盤。低遅延オーディオとWayland画面共有を標準で支える。" },
-    { term: "systemd", cat: "Init", def: "現代Linuxの9割以上が採用するInit・サービス管理基盤。並列起動やcgroups、journaldログを統合制御する。" },
-    { term: "OpenRC / runit", cat: "Init", def: "systemdを使わない軽量・高速なInitシステム。Alpine（OpenRC）やVoid（runit）で採用され、単純性と省メモリが魅力。" },
-    { term: "glibc", cat: "ライブラリ", def: "GNU C Library。大半のLinuxディストリで採用される標準Cライブラリで、商用アプリ・ゲームとの高い互換性を持つ。" },
-    { term: "musl libc", cat: "ライブラリ", def: "軽量・簡潔・安全を追求したC標準ライブラリ。Alpine LinuxやVoid musl版で採用され、5MiB級の極小コンテナを実現する。" },
-    { term: "x86-64-v3 / v4", cat: "性能", def: "AVX2（v3）やAVX-512（v4）など近代CPU命令を前提としたマイクロアーキテクチャ水準。CachyOS等の高速化ビルドの要。" },
-    { term: "LTO / PGO", cat: "性能", def: "Link-Time Optimization / Profile-Guided Optimization。プログラム全体を横断して最適化するコンパイラ技術。" },
-    { term: "EEVDF / BORE / sched_ext", cat: "性能", def: "LinuxのCPUスケジューラ方式。標準EEVDFに加え、バースト応答性を高めるBOREやeBPFで動的切替できるsched_ext（Linux 6.12+）が注目。" },
-    { term: "ext4", cat: "FS", def: "長年の実績と高速・安定性を兼ね備えたLinux標準ファイルシステム。オーバーヘッドが少なく汎用性が高い。" },
-    { term: "Btrfs", cat: "FS", def: "Copy-on-Write型モダンFS。透過圧縮や瞬時のスナップショット（Snapper/Timeshift）に強いが、一部I/Oではext4より負荷がある。" },
-    { term: "XFS", cat: "FS", def: "大容量ストレージと並列I/Oに優れた高性能ファイルシステム。RHEL / Rocky / Alma / Amazon Linuxの標準。" },
-    { term: "APT (.deb)", cat: "パッケージ", def: "Debian・Ubuntu・Mint系で使われるパッケージ管理システム。堅牢な依存解決と巨大なパッケージ数を誇る。" },
-    { term: "DNF (.rpm)", cat: "パッケージ", def: "Fedora・RHEL・Rocky・Almaで使われるRPM系パッケージマネージャ。C++実装のDNF5で大幅に高速化された。" },
-    { term: "pacman ＆ AUR", cat: "パッケージ", def: "Arch系の超高速パッケージ管理pacmanと、ユーザー投稿ビルドスクリプト集AUR。ほぼ全てのLinuxソフトを網羅する。" },
-    { term: "Flatpak", cat: "パッケージ", def: "ディストリ非依存で動くサンドボックス型デスクトップアプリ配布規格。Flathubを中心にMint/Fedora/SteamOSで標準化。" },
-    { term: "Snap", cat: "パッケージ", def: "Canonical推進のユニバーサルパッケージ形式。自動更新やサーバー向けにも使える一方、起動遅延や中央集権性で議論がある。" },
-    { term: "Proton / Wine", cat: "ゲーミング", def: "Windows用API（DirectX等）をLinuxのVulkan等へリアルタイム変換する互換層。ValveのProtonによりSteamゲームの大半がLinuxで動作。" },
-    { term: "Gamescope", cat: "ゲーミング", def: "Valve開発のマイクロコンポジタ。ゲーム解像度スケーリング・HDR・FPS制限・低遅延描画をOSレベルで制御する。" },
-    { term: "SELinux / AppArmor", cat: "セキュリティ", def: "カーネルレベルの強制アクセス制御（MAC）。プロセスが許可外のファイルや権限へ触れるのを防ぐ。RHEL/FedoraはSELinux、Ubuntu/DebianはAppArmorが標準。" },
-    { term: "Distroless", cat: "コンテナ", def: "Google等が推進する、シェルもパッケージ管理も含まない極小コンテナイメージ（約2MiB）。脆弱性（CVE）と攻撃面を最小化。" },
-    { term: "OSTree / bootc", cat: "次世代", def: "OSのファイルシステム全体をGitのようにバージョン管理・原子的デプロイする技術。Fedora AtomicやBazziteの中核。" },
-    { term: "Nix Flakes", cat: "次世代", def: "依存関係のハッシュ値を厳密にロックし、どの環境でも100%同一のビルド・OS構築を再現するNixの現代的仕様。" },
-    { term: "WSL (WSL2)", cat: "ハイブリッド", def: "Windows上で軽量仮想化された本物のLinuxカーネルとUbuntu/Debian等を統合実行する機能。開発者の約17%が利用。" },
-    { term: "ABI互換性", cat: "エンタープライズ", def: "Application Binary Interface互換。再コンパイルなしで既存バイナリが動き続ける保証であり、RHEL 10年サポートの核心価値。" },
-    { term: "DistroWatch PHR", cat: "統計", def: "DistroWatch内の各ディストリ紹介ページが1日に閲覧された回数。注目度・話題性の目安であり実インストールシェアとは別指標。" }
+    { term: "Linuxカーネル", cat: "コア", def: "CPU・メモリ・デバイスドライバ・ファイルシステムを直接制御するOSの中核。全ディストリビューションが共有する" },
+    { term: "ディストリビューション", cat: "基礎", def: "Linuxカーネルに、パッケージ管理・init・デスクトップ環境・設定哲学を組み合わせて配布する完成形OSの総称" },
+    { term: "LTS (Long Term Support)", cat: "リリース", def: "5年〜10年など長期間セキュリティ修正が保証される安定版リリース。本番サーバーや業務PCの基準" },
+    { term: "ローリングリリース", cat: "リリース", def: "大きなバージョン番号の切替を行わず、最新カーネルやアプリを継続配信する更新モデル（Arch / CachyOS / Tumbleweed等）" },
+    { term: "イミュータブルOS", cat: "次世代", def: "ルートファイルシステムを読み取り専用イメージで保護し、原子的更新と確実なロールバックを実現する設計（Silverblue / Bazzite / SteamOS / Talos）" },
+    { term: "デスクトップ環境 (DE)", cat: "UI", def: "ウィンドウマネージャ・パネル・設定アプリ等を統合したGUI環境。GNOME、KDE Plasma、Cinnamon、Xfce、COSMICなど" },
+    { term: "Wayland", cat: "描画", def: "旧来のX11を置き換える次世代ディスプレイプロトコル。セキュリティ隔離・HDR・高リフレッシュレート・マルチモニタ倍率に強い" },
+    { term: "PipeWire", cat: "音声・映像", def: "PulseAudioとJACKを統合した後継マルチメディア基盤。低遅延オーディオとWayland画面共有を標準で支える" },
+    { term: "systemd", cat: "Init", def: "現代Linuxの9割以上が採用するInit・サービス管理基盤。並列起動やcgroups、journaldログを統合制御する" },
+    { term: "OpenRC / runit", cat: "Init", def: "systemdを使わない軽量・高速なInitシステム。Alpine（OpenRC）やVoid（runit）が採用し、単純で省メモリ" },
+    { term: "glibc", cat: "ライブラリ", def: "GNU C Library。大半のLinuxディストリが採用する標準Cライブラリで、商用アプリ・ゲームとの互換性が高い" },
+    { term: "musl libc", cat: "ライブラリ", def: "軽量・簡潔・安全を追求したC標準ライブラリ。Alpine LinuxやVoid musl版が採用し、5MiB級の極小コンテナを実現" },
+    { term: "x86-64-v3 / v4", cat: "性能", def: "AVX2（v3）やAVX-512（v4）など近代CPU命令を前提としたマイクロアーキテクチャ水準。CachyOS等の高速化ビルドの要" },
+    { term: "LTO / PGO", cat: "性能", def: "Link-Time Optimization / Profile-Guided Optimization。プログラム全体を横断して最適化するコンパイラ技術" },
+    { term: "EEVDF / BORE / sched_ext", cat: "性能", def: "LinuxのCPUスケジューラ方式。標準EEVDFに加え、バースト応答性を高めるBOREや、eBPFで動的に切り替えられるsched_ext（Linux 6.12+）が注目される" },
+    { term: "ext4", cat: "FS", def: "実績と高速・安定性を兼ね備えたLinux標準ファイルシステム。オーバーヘッドが少なく汎用性が高い" },
+    { term: "Btrfs", cat: "FS", def: "Copy-on-Write型のモダンFS。透過圧縮や瞬時のスナップショット（Snapper/Timeshift）に強いが、一部I/Oではext4より負荷がある" },
+    { term: "XFS", cat: "FS", def: "大容量ストレージと並列I/Oに優れた高性能ファイルシステム。RHEL / Rocky / Alma / Amazon Linuxの標準" },
+    { term: "APT (.deb)", cat: "パッケージ", def: "Debian・Ubuntu・Mint系のパッケージ管理システム。堅牢な依存解決と膨大なパッケージ数を持つ" },
+    { term: "DNF (.rpm)", cat: "パッケージ", def: "Fedora・RHEL・Rocky・Almaで使われるRPM系パッケージマネージャ。C++実装のDNF5で大幅に高速化" },
+    { term: "pacman ＆ AUR", cat: "パッケージ", def: "Arch系の高速パッケージ管理pacmanと、ユーザー投稿のビルドスクリプト集AUR。ほぼ全てのLinuxソフトを網羅する" },
+    { term: "Flatpak", cat: "パッケージ", def: "ディストリ非依存で動く、サンドボックス型デスクトップアプリの配布規格。Flathubを中心にMint/Fedora/SteamOSで標準化" },
+    { term: "Snap", cat: "パッケージ", def: "Canonical推進のユニバーサルパッケージ形式。自動更新やサーバーにも使える一方、起動遅延や中央集権性で議論がある" },
+    { term: "Proton / Wine", cat: "ゲーミング", def: "Windows用API（DirectX等）をLinuxのVulkan等へリアルタイム変換する互換層。ValveのProtonにより、Steamゲームの大半がLinuxで動作する" },
+    { term: "Gamescope", cat: "ゲーミング", def: "Valve開発のマイクロコンポジタ。ゲーム解像度スケーリング・HDR・FPS制限・低遅延描画をOSレベルで制御する" },
+    { term: "SELinux / AppArmor", cat: "セキュリティ", def: "カーネルレベルの強制アクセス制御（MAC）。プロセスが許可外のファイルや権限へ触れるのを防ぐ。標準はRHEL/FedoraがSELinux、Ubuntu/DebianがAppArmor" },
+    { term: "Distroless", cat: "コンテナ", def: "Google等が推進する、シェルもパッケージ管理も含まない極小コンテナイメージ（約2MiB）。脆弱性（CVE）と攻撃面を最小化する" },
+    { term: "OSTree / bootc", cat: "次世代", def: "OSのファイルシステム全体をGitのようにバージョン管理し、原子的にデプロイする技術。Fedora AtomicやBazziteの中核" },
+    { term: "Nix Flakes", cat: "次世代", def: "依存関係のハッシュ値を厳密にロックし、どの環境でも同一のビルド・OS構築を再現するNixの現代的仕様" },
+    { term: "WSL (WSL2)", cat: "ハイブリッド", def: "Windows上で軽量仮想化された本物のLinuxカーネルと、Ubuntu/Debian等を統合実行する機能。開発者の約17%が利用" },
+    { term: "ABI互換性", cat: "エンタープライズ", def: "Application Binary Interface互換。再コンパイルなしで既存バイナリが動き続ける保証で、RHEL 10年サポートの核心" },
+    { term: "DistroWatch PHR", cat: "統計", def: "DistroWatch内の各ディストリ紹介ページが1日に閲覧された回数。注目度・話題性の目安で、実インストールシェアとは別指標" }
   ]
 };

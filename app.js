@@ -932,25 +932,25 @@
         if (goal === "daily") {
           if (d.categories.includes("desktop")) {
             score += 20;
-            reasons.push("デスクトップ日常利用向けに完成度が高い");
+            reasons.push("デスクトップの日常利用向けで完成度が高い");
           }
           score += d.scores.ease * 0.22;
         } else if (goal === "dev") {
           if (["ubuntu", "fedora", "arch", "cachyos", "nixos", "pop-os", "debian", "opensuse-tumbleweed", "fedora-silverblue"].includes(d.id)) {
             score += 24;
-            reasons.push("開発ツールチェイン・コンテナ・情報量が豊富");
+            reasons.push("開発ツール・コンテナ・情報量が豊富");
           }
           score += d.scores.freshness * 0.16;
         } else if (goal === "gaming") {
           if (d.categories.includes("gaming")) {
             score += 28;
-            reasons.push("ゲーミング向け最適化・ドライバ対応が優秀");
+            reasons.push("ゲーミング最適化・ドライバ対応が優秀");
           }
           score += (d.gamingIndex - 70) * 0.65;
         } else if (goal === "server") {
           if (d.categories.includes("server")) {
             score += 26;
-            reasons.push("サーバー・クラウド本番運用に実績あり");
+            reasons.push("サーバー・クラウド本番運用の実績あり");
           }
           score += d.scores.stability * 0.22;
         } else if (goal === "oldpc") {
@@ -971,7 +971,7 @@
         } else if (goal === "security") {
           if (d.categories.includes("security")) {
             score += 36;
-            reasons.push("セキュリティ診断・匿名プライバシー保護専用設計");
+            reasons.push("セキュリティ診断・匿名性保護の専用設計");
           }
         }
 
@@ -979,7 +979,7 @@
         if (ram <= 2) {
           if (d.idleRamMb <= 380) {
             score += 18;
-            reasons.push("2GB以下メモリ環境でも軽快に動作");
+            reasons.push("2GB以下のメモリでも軽快");
           } else if (d.minRamGb >= 4) {
             score -= 26;
           }
@@ -994,7 +994,7 @@
         if (exp === "beginner") {
           if (d.scores.ease >= 85) {
             score += 16;
-            reasons.push("GUI設定・ドキュメントが親切で導入しやすい");
+            reasons.push("GUI設定とドキュメントが充実し導入しやすい");
           } else if (d.scores.ease < 55) {
             score -= 22;
           }
@@ -1003,7 +1003,7 @@
         } else if (exp === "advanced") {
           if (["arch", "cachyos", "nixos", "gentoo", "void", "debian", "talos", "opensuse-tumbleweed", "fedora"].includes(d.id)) {
             score += 14;
-            reasons.push("細かい制御・最適化・自動化ポテンシャルが高い");
+            reasons.push("細かい制御・最適化・自動化に向く");
           }
         }
 
@@ -1176,7 +1176,7 @@
           <div style="text-align:center; padding:18px 8px;">
             <div class="mono" style="font-size:0.8rem; color:var(--teal); font-weight:700;">QUIZ COMPLETE</div>
             <h3 style="font-size:1.5rem; margin:6px 0;">${score} / ${total} 問正解（${pct}%） — ${rank}</h3>
-            <p style="font-size:0.88rem; color:var(--ink-secondary); margin-bottom:16px;">別のカテゴリに挑戦するか、図鑑・ベンチマーク解説を振り返ってみましょう。</p>
+            <p style="font-size:0.88rem; color:var(--ink-secondary); margin-bottom:16px;">別のカテゴリに挑戦するか、図鑑・ベンチマーク解説を見直そう</p>
             <button type="button" class="btn btn-primary btn-sm" id="quiz-restart-btn">もう一度挑戦する</button>
           </div>
         `;
