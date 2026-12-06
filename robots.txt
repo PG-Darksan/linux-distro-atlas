@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linux-distro-atlas.hisator-notebook.com/sitemap.xml
