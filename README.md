@@ -2,7 +2,7 @@
 
 主要 **31** のLinuxディストリビューションを網羅解説し、**2026年最新の用途別シェア率**・**性能ベンチマーク比較**・**系統樹**・**並列VS比較**・**最適ディストリ診断**・**パッケージコマンド変換**・**理解度クイズ**を1ページにまとめたインタラクティブ技術リファレンスです。
 
-- **公開URL (GitHub Pages):** https://pg-darksan.github.io/linux-distro-atlas/
+- **公開URL (GitHub Pages):** https://linux-distro-atlas.hisator-notebook.com/
 
 ## 主なコンテンツ
 
