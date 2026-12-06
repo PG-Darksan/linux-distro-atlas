@@ -1142,7 +1142,7 @@ window.LINUX_ATLAS_DATA = {
       releaseModel: "lts",
       releaseLabel: "半年毎リリース (2年サポート)",
       founded: 2005,
-      latestVersion: "Alpine 3.22 / 3.23",
+      latestVersion: "Alpine 3.24 / 3.25",
       de: "CLI主軸（軽量WM導入可）",
       pkg: "APK (超高速)",
       init: "OpenRC",
